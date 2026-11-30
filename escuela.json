@@ -771,7 +771,33 @@
      "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/6420ca440061395225751b2835e55c40b7650e0fc1f83d71f578f71a35d315b5/6420ca440061395225751b2835e55c40b7650e0fc1f83d71f578f71a35d315b5.mp3"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "autor": "Escuela Sabática Viva",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/60a737161bb9fa2551c3299cab270924ff923e236a58df2e2c6ed5fe93a081f7/60a737161bb9fa2551c3299cab270924ff923e236a58df2e2c6ed5fe93a081f7.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/60a737161bb9fa2551c3299cab270924ff923e236a58df2e2c6ed5fe93a081f7/thumb/60a737161bb9fa2551c3299cab270924ff923e236a58df2e2c6ed5fe93a081f7.webp"
+    },
+    {
+     "autor": "Escrito Está",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/8e7f9131c7432044237deb4969958b7d2860e1d0dbb93c6c8964788a8ec728a5/8e7f9131c7432044237deb4969958b7d2860e1d0dbb93c6c8964788a8ec728a5.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/8e7f9131c7432044237deb4969958b7d2860e1d0dbb93c6c8964788a8ec728a5/thumb/8e7f9131c7432044237deb4969958b7d2860e1d0dbb93c6c8964788a8ec728a5.webp"
+    },
+    {
+     "autor": "Pastor Daniel Herrera",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6/thumb/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6.webp"
+    },
+    {
+     "autor": "Nuevo Tiempo Chile",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e74330a1c5ac5d9ae08155b71a91709eecbb012b3fc052d5d7170cc3ec6a8136/e74330a1c5ac5d9ae08155b71a91709eecbb012b3fc052d5d7170cc3ec6a8136.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e74330a1c5ac5d9ae08155b71a91709eecbb012b3fc052d5d7170cc3ec6a8136/thumb/e74330a1c5ac5d9ae08155b71a91709eecbb012b3fc052d5d7170cc3ec6a8136.webp"
+    },
+    {
+     "autor": "SUMtv Latino",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e78128fbf58209ac6438b478909866c0c17ac068aa449adf34dc4df13aa0b477/e78128fbf58209ac6438b478909866c0c17ac068aa449adf34dc4df13aa0b477.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e78128fbf58209ac6438b478909866c0c17ac068aa449adf34dc4df13aa0b477/thumb/e78128fbf58209ac6438b478909866c0c17ac068aa449adf34dc4df13aa0b477.webp"
+    }
+   ]
   },
   {
    "n": 11,
@@ -796,7 +822,7 @@
     {
      "fecha": "2026-12-07",
      "titulo": "Una Madre en Israel",
-     "audio": null
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/9bc6e3d1d11851692fb3bf954b05094de240000d3ad810a517b27806d52918d5/9bc6e3d1d11851692fb3bf954b05094de240000d3ad810a517b27806d52918d5.mp3"
     },
     {
      "fecha": "2026-12-08",
