@@ -783,6 +783,11 @@
      "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/8e7f9131c7432044237deb4969958b7d2860e1d0dbb93c6c8964788a8ec728a5/thumb/8e7f9131c7432044237deb4969958b7d2860e1d0dbb93c6c8964788a8ec728a5.webp"
     },
     {
+     "autor": "Pastor Alejandro Bullon",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/40608c5eb4c874fcf3ec5163ed8578b5ab03e094ad8e20113028b792cc12010a/40608c5eb4c874fcf3ec5163ed8578b5ab03e094ad8e20113028b792cc12010a.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/40608c5eb4c874fcf3ec5163ed8578b5ab03e094ad8e20113028b792cc12010a/thumb/40608c5eb4c874fcf3ec5163ed8578b5ab03e094ad8e20113028b792cc12010a.webp"
+    },
+    {
      "autor": "Pastor Daniel Herrera",
      "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6.mp4",
      "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6/thumb/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6.webp"
@@ -827,12 +832,12 @@
     {
      "fecha": "2026-12-08",
      "titulo": "Un Llamado al Arrepentimiento",
-     "audio": null
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/6c210af2c15faf6847cc465bb5fc801811f78a9966d75ff6546032f9dd8a729d/6c210af2c15faf6847cc465bb5fc801811f78a9966d75ff6546032f9dd8a729d.mp3"
     },
     {
      "fecha": "2026-12-09",
      "titulo": "Esperanza en el Exilio",
-     "audio": null
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/fd08f8ea08850a23b3025b28f6365cea7e0b6eb7f5d687875bbc4dca371a9a32/fd08f8ea08850a23b3025b28f6365cea7e0b6eb7f5d687875bbc4dca371a9a32.mp3"
     },
     {
      "fecha": "2026-12-10",
