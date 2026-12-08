@@ -850,7 +850,38 @@
      "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/8d3e6475e5ba70877a526c6b528fb0b7fa7f1074145a91a25421e1f4bae65079/8d3e6475e5ba70877a526c6b528fb0b7fa7f1074145a91a25421e1f4bae65079.mp3"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "autor": "Escuela Sabática Viva",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/c9ba3742a26933138ec57be510a0df01f9c321d6ffa9ad0f2c828fd3ce4aedd9/c9ba3742a26933138ec57be510a0df01f9c321d6ffa9ad0f2c828fd3ce4aedd9.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/c9ba3742a26933138ec57be510a0df01f9c321d6ffa9ad0f2c828fd3ce4aedd9/thumb/c9ba3742a26933138ec57be510a0df01f9c321d6ffa9ad0f2c828fd3ce4aedd9.webp"
+    },
+    {
+     "autor": "Escrito Está",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/4524aafbb5dd1af849deab9221522fab3d15b86be7883ec4a4aa0702a2b6c2d1/4524aafbb5dd1af849deab9221522fab3d15b86be7883ec4a4aa0702a2b6c2d1.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/4524aafbb5dd1af849deab9221522fab3d15b86be7883ec4a4aa0702a2b6c2d1/thumb/4524aafbb5dd1af849deab9221522fab3d15b86be7883ec4a4aa0702a2b6c2d1.webp"
+    },
+    {
+     "autor": "Pastor Alejandro Bullon",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/2eba1c38af9bef30892f20e286e096c9473ea357aee3398dd62c25a216582952/2eba1c38af9bef30892f20e286e096c9473ea357aee3398dd62c25a216582952.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/2eba1c38af9bef30892f20e286e096c9473ea357aee3398dd62c25a216582952/thumb/2eba1c38af9bef30892f20e286e096c9473ea357aee3398dd62c25a216582952.webp"
+    },
+    {
+     "autor": "Pastor Daniel Herrera",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/f25019cdc22bf880f65941b4704112805291aa69afd29536df92a9c611b5e0c2/f25019cdc22bf880f65941b4704112805291aa69afd29536df92a9c611b5e0c2.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/f25019cdc22bf880f65941b4704112805291aa69afd29536df92a9c611b5e0c2/thumb/f25019cdc22bf880f65941b4704112805291aa69afd29536df92a9c611b5e0c2.webp"
+    },
+    {
+     "autor": "Nuevo Tiempo Chile",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/0607c811b5f235bf5fb0393d8bf71115f83451ee6d125b50862405b3326eddbf/0607c811b5f235bf5fb0393d8bf71115f83451ee6d125b50862405b3326eddbf.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/0607c811b5f235bf5fb0393d8bf71115f83451ee6d125b50862405b3326eddbf/thumb/0607c811b5f235bf5fb0393d8bf71115f83451ee6d125b50862405b3326eddbf.webp"
+    },
+    {
+     "autor": "SUMtv Latino",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/b226ed35a60b940cf5d8506ad27db1f150b7ca535feaa8745ad1e77b6cde2dd6/b226ed35a60b940cf5d8506ad27db1f150b7ca535feaa8745ad1e77b6cde2dd6.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/b226ed35a60b940cf5d8506ad27db1f150b7ca535feaa8745ad1e77b6cde2dd6/thumb/b226ed35a60b940cf5d8506ad27db1f150b7ca535feaa8745ad1e77b6cde2dd6.webp"
+    }
+   ]
   },
   {
    "n": 12,
@@ -875,7 +906,7 @@
     {
      "fecha": "2026-12-14",
      "titulo": "Pentecostés",
-     "audio": null
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/e69dfa588b306f0c307d30baacbb6e07f0e7367033953d404a2c8eef2b1d1d5f/e69dfa588b306f0c307d30baacbb6e07f0e7367033953d404a2c8eef2b1d1d5f.mp3"
     },
     {
      "fecha": "2026-12-15",
