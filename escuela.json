@@ -929,7 +929,28 @@
      "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/4966a45036106a3bb060ae6a63b1808bac191530cfcdf1eb6205b7eb7814754d/4966a45036106a3bb060ae6a63b1808bac191530cfcdf1eb6205b7eb7814754d.mp3"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "autor": "Escuela Sabática Viva",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e7a6d55c50d78fab3269ee1911e8eea917aa169ca490ec89940b3848d82bde18/e7a6d55c50d78fab3269ee1911e8eea917aa169ca490ec89940b3848d82bde18.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e7a6d55c50d78fab3269ee1911e8eea917aa169ca490ec89940b3848d82bde18/thumb/e7a6d55c50d78fab3269ee1911e8eea917aa169ca490ec89940b3848d82bde18.webp"
+    },
+    {
+     "autor": "Escrito Está",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/4381865852c18504ba6804fa6e4f7d3d438ef8d909b1e1f49ade4fe6fb17cf32/4381865852c18504ba6804fa6e4f7d3d438ef8d909b1e1f49ade4fe6fb17cf32.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/4381865852c18504ba6804fa6e4f7d3d438ef8d909b1e1f49ade4fe6fb17cf32/thumb/4381865852c18504ba6804fa6e4f7d3d438ef8d909b1e1f49ade4fe6fb17cf32.webp"
+    },
+    {
+     "autor": "Pastor Daniel Herrera",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/d3f603e54227fc43b5aa3deb11966df6be23a01af91281d0d04c648beef088fa/d3f603e54227fc43b5aa3deb11966df6be23a01af91281d0d04c648beef088fa.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/d3f603e54227fc43b5aa3deb11966df6be23a01af91281d0d04c648beef088fa/thumb/d3f603e54227fc43b5aa3deb11966df6be23a01af91281d0d04c648beef088fa.webp"
+    },
+    {
+     "autor": "Nuevo Tiempo Chile",
+     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/f6b73a0c1fb2f9e0e74598326a2814f2dd3ac2159b177402db2397b5367b4569/f6b73a0c1fb2f9e0e74598326a2814f2dd3ac2159b177402db2397b5367b4569.mp4",
+     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/f6b73a0c1fb2f9e0e74598326a2814f2dd3ac2159b177402db2397b5367b4569/thumb/f6b73a0c1fb2f9e0e74598326a2814f2dd3ac2159b177402db2397b5367b4569.webp"
+    }
+   ]
   },
   {
    "n": 13,
@@ -954,7 +975,7 @@
     {
      "fecha": "2026-12-21",
      "titulo": "La Profecía Confirma la Biblia",
-     "audio": null
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/13db29142f5c30113d93ba4856c4a16fb15e01ca2c8622f607c5f326876ee558/13db29142f5c30113d93ba4856c4a16fb15e01ca2c8622f607c5f326876ee558.mp3"
     },
     {
      "fecha": "2026-12-22",
