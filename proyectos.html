@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyectos — IASD Las Lomas</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Proyectos de la IASD Las Lomas: Presupuestos, Agenda de la iglesia, Solicitud del templo y otras herramientas para el trabajo de la iglesia.">
+  <link rel="canonical" href="https://iasdlaslomas.com/proyectos">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IASD Las Lomas">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Proyectos — IASD Las Lomas">
+  <meta property="og:description" content="Proyectos de la IASD Las Lomas: Presupuestos, Agenda de la iglesia, Solicitud del templo y otras herramientas para el trabajo de la iglesia.">
+  <meta property="og:url" content="https://iasdlaslomas.com/proyectos">
+  <meta property="og:image" content="https://iasdlaslomas.com/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fachada de la Iglesia Adventista del Séptimo Día Las Lomas">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#EDEAE3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="tema.css">
+<script src="tema.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); line-height: var(--leading-normal); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 var(--space-6); }
+  section { padding: clamp(2.5rem, 6vh, 4rem) 0; }
+
+  header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--color-crema-100) 90%, transparent); backdrop-filter: blur(10px); border-bottom: var(--line-thin) solid var(--border); }
+  .nav { display: flex; align-items: center; gap: var(--space-5); padding: var(--space-3) var(--space-6); max-width: 1120px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: var(--space-3); text-decoration: none; color: var(--ink); }
+  .brand svg { width: 40px; height: auto; stroke: var(--accent-press); }
+  .brand .name { font-weight: 700; letter-spacing: var(--tracking-wider); font-size: var(--text-sm); text-transform: uppercase; }
+  .brand .desc { display: block; font-family: var(--font-script); font-style: italic; font-size: var(--text-xs); letter-spacing: 0; text-transform: none; color: var(--ink-muted); }
+  .nav nav { margin-left: auto; display: flex; gap: var(--space-5); align-items: center; }
+  .nav nav a { color: var(--ink-soft); text-decoration: none; font-size: var(--text-sm); font-weight: 600; }
+  .nav nav a:hover, .nav nav a.actual { color: var(--accent-press); }
+  .nav-toggle { display: none; margin-left: auto; background: transparent; border: none; cursor: pointer; padding: 6px; color: var(--ink); }
+  .nav-toggle svg { width: 24px; height: 24px; display: block; }
+  @media (max-width: 960px) {
+    .nav-toggle { display: block; }
+    .nav nav { display: none; position: absolute; top: 100%; left: 0; right: 0; margin: 0; flex-direction: column; align-items: flex-start; gap: 0; background: color-mix(in srgb, var(--color-crema-100) 97%, transparent); backdrop-filter: blur(10px); border-bottom: var(--line-thin) solid var(--border); padding: var(--space-2) var(--space-6) var(--space-4); box-shadow: var(--shadow-md); }
+    .nav nav.abierto { display: flex; }
+    .nav nav a { padding: 10px 0; font-size: var(--text-base); width: 100%; }
+  }
+
+  .hero-mini { background: var(--bg-inverted); color: var(--ink-on-dark); padding: clamp(2.5rem, 6vh, 4rem) 0; }
+  .hero-mini .kicker { color: var(--color-cielo-300); }
+  .hero-mini h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin: var(--space-2) 0 0; letter-spacing: var(--tracking-tight); line-height: var(--leading-tight); }
+  .kicker { font-size: var(--text-xs); letter-spacing: var(--tracking-wider); text-transform: uppercase; font-weight: 700; color: var(--accent-press); }
+  .loma { display: block; width: 100%; height: 48px; }
+
+  .min { display: grid; grid-template-columns: 88px 1fr; gap: var(--space-5); background: var(--bg-elevated); border: var(--line-thin) solid var(--border); border-radius: var(--radius-lg); padding: var(--space-6); box-shadow: var(--shadow-sm); margin-bottom: var(--space-5); }
+  .min .icon { width: 72px; height: 72px; border-radius: var(--radius-md); background: var(--bg-tinted); border: var(--line-thin) solid var(--border-strong); display: flex; align-items: center; justify-content: center; }
+  .min .icon svg { width: 42px; height: 42px; stroke: var(--accent-press); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+  .min h2 { margin: 0 0 var(--space-2); font-size: var(--text-xl); font-weight: 600; letter-spacing: var(--tracking-tight); }
+  .min p { margin: 0 0 var(--space-3); color: var(--ink-soft); }
+  .min .datos { display: flex; gap: var(--space-4); flex-wrap: wrap; align-items: center; }
+  .min .meta { font-size: var(--text-xs); letter-spacing: var(--tracking-wide); text-transform: uppercase; font-weight: 700; color: var(--ink-muted); }
+  .min a.fb { font-size: var(--text-sm); font-weight: 600; color: var(--accent-press); text-decoration: none; }
+  .min a.fb:hover { text-decoration: underline; }
+  @media (max-width: 560px) { .min { grid-template-columns: 1fr; } }
+
+  .invita { background: var(--bg-tinted); border-left: var(--line-bold) solid var(--accent); padding: var(--space-5); margin-top: var(--space-6); }
+  .invita p { margin: 0; color: var(--ink-soft); }
+  .invita b { color: var(--ink); }
+
+  footer { background: var(--bg-inverted); color: var(--ink-on-dark); padding: var(--space-6) 0; margin-top: var(--space-8); }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: var(--space-5); align-items: center; justify-content: space-between; max-width: 1120px; }
+  footer small { color: var(--color-gris-400); font-size: var(--text-xs); }
+  footer a { color: var(--color-cielo-300); text-decoration: none; font-size: var(--text-sm); font-weight: 600; }
+  .hero-mini .bajada { max-width: 680px; margin: var(--space-4) 0 0; color: var(--color-gris-300, #c9c9c9); font-size: var(--text-lg); }
+  .titulo { font-size: clamp(1.8rem, 4vw, 2.4rem); margin: var(--space-2) 0 var(--space-4); letter-spacing: var(--tracking-tight); }
+  .intro { color: var(--ink-soft); font-size: var(--text-lg); margin: 0 0 var(--space-6); }
+  .video { margin: 0 0 var(--space-7, 2.5rem); }
+  .video video { width: 100%; display: block; border-radius: var(--radius-lg); background: #111; aspect-ratio: 16 / 9; }
+  .video figcaption { font-size: var(--text-xs); color: var(--ink-muted); margin-top: var(--space-2); }
+  .porque, .necesita { background: var(--bg-tinted); border-left: var(--line-bold) solid var(--accent); padding: var(--space-5) var(--space-6); margin: var(--space-6) 0; }
+  .porque h3, .necesita h3 { margin: 0 0 var(--space-3); font-size: var(--text-xl); }
+  .porque p, .necesita p { color: var(--ink-soft); margin: 0 0 var(--space-3); }
+  .porque ul, .necesita ul, .proy ul { margin: 0 0 var(--space-3); padding-left: 1.2em; color: var(--ink-soft); }
+  .porque li, .necesita li, .proy li { margin: 4px 0; }
+  .necesita .sig { margin: 0; font-size: var(--text-sm); }
+  .proy { background: var(--bg-elevated); border: var(--line-thin) solid var(--border); border-radius: var(--radius-lg); padding: var(--space-6); margin: var(--space-6) 0; scroll-margin-top: 90px; }
+  .proy .cab { display: flex; gap: var(--space-4); align-items: center; margin-bottom: var(--space-4); }
+  .proy .cab h3 { margin: 0 0 4px; font-size: var(--text-2xl, 1.6rem); letter-spacing: var(--tracking-tight); }
+  .ico { font-size: 2.2rem; width: 64px; height: 64px; flex: none; display: grid; place-items: center; border-radius: var(--radius-md); background: var(--bg-tinted); border: var(--line-thin) solid var(--border-strong); }
+  .proy .que { color: var(--ink-soft); margin: 0 0 var(--space-4); }
+  .cols { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--space-6); }
+  .cols h4 { margin: 0 0 var(--space-2); font-size: var(--text-xs); letter-spacing: var(--tracking-wider); text-transform: uppercase; color: var(--accent-press); }
+  .cols p { color: var(--ink-soft); margin: 0; }
+  @media (max-width: 700px) { .cols { grid-template-columns: 1fr; gap: var(--space-2); } }
+  .ir { display: inline-block; margin-top: var(--space-4); font-weight: 700; color: var(--accent-press); text-decoration: none; }
+  .ir:hover { text-decoration: underline; }
+  .chip { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: var(--tracking-wide); text-transform: uppercase; padding: 3px 10px; border-radius: 999px; border: 1px solid currentColor; }
+  .chip.uso { color: #2f7a4a; } .chip.prueba { color: #a86f10; } .chip.camino { color: var(--ink-muted); }
+  .conexion { display: grid; grid-template-columns: 1fr auto 1.2fr auto 1fr; gap: var(--space-3); align-items: center; margin: var(--space-6) 0; text-align: center; }
+  .conexion .paso { background: var(--bg-elevated); border: var(--line-thin) solid var(--border-strong); border-radius: var(--radius-md); padding: var(--space-4); }
+  .conexion .centro { border-color: var(--accent); border-width: 2px; }
+  .conexion b { display: block; } .conexion span { font-size: var(--text-xs); color: var(--ink-muted); }
+  .conexion .flecha { font-size: 1.6rem; color: var(--accent-press); }
+  @media (max-width: 700px) { .conexion { grid-template-columns: 1fr; } .conexion .flecha { transform: rotate(90deg); } }
+  .otros { background: var(--bg-tinted); }
+  .otros .wrap { max-width: 1120px; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--space-4); }
+  .mini { background: var(--bg-elevated); border: var(--line-thin) solid var(--border); border-radius: var(--radius-lg); padding: var(--space-5); }
+  .mini .ico { width: 52px; height: 52px; font-size: 1.7rem; margin-bottom: var(--space-3); }
+  .mini h3 { margin: 0 0 6px; font-size: var(--text-lg); }
+  .mini p { margin: var(--space-3) 0 0; color: var(--ink-soft); font-size: var(--text-sm); }
+  .nota-final { margin-top: var(--space-6); color: var(--ink-soft); }
+  .otros + footer { margin-top: 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 160 120" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M14,102 Q80,88 146,102"/><path d="M36,22 L54,16 L54,94 L36,94 Z"/><line x1="54" y1="12" x2="54" y2="94"/><line x1="42" y1="48" x2="98" y2="48"/><path d="M62,48 L110,48 L110,94 L62,94 Z"/><line x1="110" y1="48" x2="74" y2="94"/>
+      </svg>
+      <span>
+        <span class="name">Las Lomas</span>
+        <span class="desc">Iglesia Adventista del Séptimo Día</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="anuncios.html">Anuncios</a>
+      <a href="programa.html">Programa</a>
+      <a href="escuela.html">Escuela Sabática</a>
+      <a href="calendario.html">Calendario</a>
+      <a href="ministerios.html">Ministerios</a>
+      <a href="redes.html">Redes</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+
+<div class="hero-mini">
+  <div class="wrap">
+    <span class="kicker">Herramientas de la iglesia</span>
+    <h1>Proyectos</h1>
+    <p class="bajada">Herramientas que estamos construyendo para que el trabajo de la iglesia sea más ordenado, más claro y más fácil de coordinar. Cada una nació de una necesidad concreta.</p>
+  </div>
+</div>
+<svg class="loma" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0,48 L0,40 Q720,-22 1440,40 L1440,48 Z" fill="var(--color-carbon-800)" transform="scale(1,-1) translate(0,-48)"/>
+</svg>
+
+<section>
+  <div class="wrap">
+    <span class="kicker">Nuevo · Diciembre 2026</span>
+    <h2 class="titulo">Planeación 2027</h2>
+    <p class="intro">Tres herramientas que trabajan juntas para planear el año: <b>qué</b> se va a hacer y cuánto cuesta (Presupuestos), <b>cuándo</b> y sin choques (Agenda), y <b>quién más</b> usa nuestro templo (Solicitud del templo). Este video de dos minutos las presenta al pastor y a los ancianos.</p>
+
+    <figure class="video">
+      <video controls preload="metadata" playsinline poster="proyectos-planeacion-2027.jpg">
+        <source src="proyectos-planeacion-2027.mp4" type="video/mp4">
+      </video>
+      <figcaption>Las pantallas del video usan datos de ejemplo con nombres ficticios.</figcaption>
+    </figure>
+
+    <div class="porque">
+      <h3>¿Por qué?</h3>
+      <p>Hasta ahora la planeación del año nos llegaba por WhatsApp, en papel o en archivos de Excel sueltos, y muchas veces a última hora. Así es fácil que:</p>
+      <ul>
+        <li>dos departamentos programen actividades el mismo día;</li>
+        <li>una actividad choque con el calendario de la Asociación;</li>
+        <li>un presupuesto llegue sin decir para qué es cada peso;</li>
+        <li>el templo se preste por teléfono sin que quede registro, y se aparte dos veces.</li>
+      </ul>
+      <p>Nadie veía el año completo. La idea es tener <b>un solo lugar</b>, donde cada departamento captura lo suyo y los ancianos, el pastor y la junta revisan y aprueban con toda la información a la vista.</p>
+    </div>
+
+    <article class="proy" id="presupuestos">
+      <div class="cab"><span class="ico" aria-hidden="true">💰</span><div><h3>Presupuestos por departamento</h3><span class="chip uso">En línea</span></div></header>
+      <p class="que">Cada departamento presenta su plan y su presupuesto del año con el formato del <b>Plan Estratégico</b>: los tres ejes (más cerca de Dios, de la Iglesia y de la Comunidad), la línea de crecimiento con su diagnóstico y objetivo, y cada actividad con lo que cuesta.</p>
+      <div class="cols">
+        <div><h4>Qué hace</h4><ul>
+          <li>Suma sola el total por actividad, por eje y del departamento.</li>
+          <li>Antes de enviar, <i>Revisar y enviar</i> muestra el total y lo que falta completar.</li>
+          <li>El pastor y los editores lo aprueban o lo devuelven con observaciones; lo aprobado ya no se puede cambiar.</li>
+          <li><b>¿Cuándo?</b> de cada actividad y <b>¿cada cuándo?</b> de cada gasto: un gasto mensual o trimestral se suma las veces que toca, y el plan muestra cuánto se pide cada mes.</li>
+          <li><b>Tableros de los ancianos</b>: el general, con cuánto pide toda la iglesia por eje y por estado, y el de cada anciano encargado, con lo que piden sus áreas mes por mes.</li>
+          <li>Se imprime en el formato del Plan Estratégico y se descarga a Excel.</li>
+        </ul></div>
+        <div><h4>Quién la usa</h4><ul>
+          <li><b>Directores</b>: capturan su plan.</li>
+          <li><b>Anciano encargado</b>: ve el plan de sus departamentos.</li>
+          <li><b>Pastor y editores</b>: revisan, aprueban y ven el tablero.</li>
+        </ul>
+        <h4>Estado</h4><p>En línea desde el 14 de diciembre de 2026, con el año 2027 abierto.</p></div>
+      </div>
+      <a class="ir" href="presupuestos/2027">Abrir Presupuestos 2027 →</a>
+    </article>
+
+    <article class="proy" id="agenda">
+      <div class="cab"><span class="ico" aria-hidden="true">📅</span><div><h3>Agenda de la iglesia</h3><span class="chip uso">En línea</span></div></div>
+      <p class="que">Cada departamento pone las fechas de sus actividades del año. La agenda pasa primero por la <b>junta de ancianos</b> y después por la <b>junta directiva</b>; cualquiera de las dos puede aprobarla o devolverla con una nota.</p>
+      <div class="cols">
+        <div><h4>Qué hace</h4><ul>
+          <li><b>Avisa los choques</b> en el momento: con otro departamento, con los eventos de la iglesia o con el calendario de la Asociación.</li>
+          <li>Cada actividad dice si usa dinero del <b>presupuesto aprobado</b> o si pide una partida nueva.</li>
+          <li>Un solo <b>calendario</b> (semana, mes o año) con lo aprobado, lo que está en revisión, la Asociación, las sesiones de junta y los préstamos del templo.</li>
+          <li><b>Puntos para la junta</b>: se proponen antes de la junta de ancianos (el miércoles previo a la sesión del primer sábado) y el orden del día sale listo para imprimir.</li>
+          <li><b>Comedor</b>: cada director lo pide para su evento.</li>
+          <li>La secretaría recibe todo en una bandeja para presentarlo a la junta.</li>
+        </ul></div>
+        <div><h4>Quién la usa</h4><ul>
+          <li><b>Directores</b>: capturan sus actividades.</li>
+          <li><b>Ancianos y pastor</b>: revisan y aprueban.</li>
+          <li><b>Junta directiva</b>: aprueba al final.</li>
+          <li><b>Secretaría</b>: junta la información para la sesión.</li>
+        </ul>
+        <h4>Estado</h4><p>En línea desde el 14 de diciembre de 2026, con los 24 departamentos creados y 2027 abierto.</p></div>
+      </div>
+      <a class="ir" href="agenda/2027">Abrir la Agenda 2027 →</a>
+    </article>
+
+    <article class="proy" id="solicitud">
+      <div class="cab"><span class="ico" aria-hidden="true">⛪</span><div><h3>Solicitud del templo</h3><span class="chip uso">En línea</span></div></div>
+      <p class="que">Cuando otra iglesia u organización quiere usar nuestro templo o salón, lo pide en línea con su cuenta de Google: el evento, la fecha y hora, cuántas personas, qué espacios y qué servicios necesita.</p>
+      <div class="cols">
+        <div><h4>Qué hace</h4><ul>
+          <li>Los ancianos ven al momento si esa fecha choca con algo de la agenda.</li>
+          <li>Pueden aprobar, no aprobar o llevarla a la junta directiva, con una respuesta escrita.</li>
+          <li>Quien lo pidió ve la respuesta en la misma página.</li>
+          <li>Lo aprobado aparece <b>ocupado</b> en el calendario de la Agenda, para que nadie más lo aparte.</li>
+        </ul></div>
+        <div><h4>Quién la usa</h4><ul>
+          <li><b>Otras iglesias</b>: piden el espacio.</li>
+          <li><b>Junta de ancianos</b>: contesta.</li>
+          <li><b>Directores</b>: ven las fechas ocupadas, sin los datos de contacto.</li>
+        </ul>
+        <h4>Estado</h4><p>En línea desde el 14 de diciembre de 2026.</p></div>
+      </div>
+      <a class="ir" href="solicitud">Abrir la Solicitud del templo →</a>
+    </article>
+
+    <div class="conexion" aria-label="Cómo se conectan">
+      <div class="paso"><b>Presupuesto aprobado</b><span>las partidas autorizadas</span></div>
+      <div class="flecha" aria-hidden="true">→</div>
+      <div class="paso centro"><b>Agenda</b><span>fechas, dinero y revisión de ancianos y junta</span></div>
+      <div class="flecha" aria-hidden="true">←</div>
+      <div class="paso"><b>Solicitud del templo</b><span>préstamos aprobados</span></div>
+    </div>
+
+    <div class="necesita">
+      <h3>Les pedimos su visto bueno</h3>
+      <p>Para manejar la planeación 2027 de esta manera: presupuestos, agenda y solicitud del templo en un solo lugar.</p>
+      <p class="sig"><b>Con su visto bueno, seguimos con:</b></p>
+      <ul>
+        <li>Los correos de Google de los <b>ancianos</b>, para darles acceso a la revisión.</li>
+        <li>Los correos de los <b>directores</b> de cada departamento.</li>
+        <li>El <b>calendario de la Asociación 2027</b>, en cuanto llegue, para que la Agenda avise los choques con él.</li>
+      </ul>
+      <p class="sig"><b>Después:</b> avisos por WhatsApp (proponer puntos para la junta y recibir recordatorios desde el Asistente de la iglesia).</p>
+    </div>
+  </div>
+</section>
+
+<section class="otros">
+  <div class="wrap">
+    <span class="kicker">También en marcha</span>
+    <h2 class="titulo">Otros proyectos</h2>
+    <div class="rejilla">
+      <article class="mini"><span class="ico" aria-hidden="true">📝</span><h3>Panel del programa del sábado</h3><span class="chip uso">En uso</span>
+        <p>Cada encargado arma su parte del programa (Escuela Sabática, Culto Divino, Culto Joven) desde el celular. Los invitados participan con un enlace y el programa se publica en el sitio.</p></article>
+      <article class="mini"><span class="ico" aria-hidden="true">🎛️</span><h3>Cabina Las Lomas</h3><span class="chip prueba">En pruebas</span>
+        <p>Una sola página para manejar la transmisión, las cámaras, la pantalla y el sonido del templo, en la cabina o a distancia. Solo para el equipo de Multimedia.</p></article>
+      <article class="mini"><span class="ico" aria-hidden="true">💬</span><h3>Asistente de WhatsApp</h3><span class="chip uso">En uso</span>
+        <p>Contesta horarios, ubicación, anuncios y el programa del sábado a cualquier persona que escriba, y avisa al equipo cuando alguien necesita atención.</p></article>
+      <article class="mini"><span class="ico" aria-hidden="true">🌐</span><h3>Sitio web</h3><span class="chip uso">En uso</span>
+        <p>iasdlaslomas.com: anuncios, programa del sábado, Escuela Sabática, calendario, ministerios y videos de los cultos.</p></article>
+      <article class="mini"><span class="ico" aria-hidden="true">📡</span><h3>Transmisiones automáticas</h3><span class="chip uso">En uso</span>
+        <p>Los eventos de YouTube de cada sábado se crean solos, para que la transmisión esté lista sin trabajo de último momento.</p></article>
+      <article class="mini"><span class="ico" aria-hidden="true">🎵</span><h3>Himnario en ProPresenter</h3><span class="chip prueba">Avanzado</span>
+        <p>Los 613 himnos con sus letras revisadas, listos para proyectar, con sus pistas cantadas e instrumentales.</p></article>
+      <article class="mini"><span class="ico" aria-hidden="true">🎚️</span><h3>Guardián de la consola</h3><span class="chip uso">En uso</span>
+        <p>Vigila la consola de sonido en los horarios de culto, para que la mezcla de la sala y de la transmisión no se descomponga por accidente.</p></article>
+      <article class="mini"><span class="ico" aria-hidden="true">🗳️</span><h3>Comisión de Nombramientos</h3><span class="chip uso">Usado en 2027</span>
+        <p>La comisión vota los nombramientos desde el celular de cada miembro, con el registro de cada acuerdo.</p></article>
+      <article class="mini"><span class="ico" aria-hidden="true">🎬</span><h3>Anuncios en video</h3><span class="chip uso">En uso</span>
+        <p>Los anuncios de la semana en video para la pantalla del templo y las redes de la iglesia.</p></article>
+      <article class="mini"><span class="ico" aria-hidden="true">📱</span><h3>App del panel para iPhone</h3><span class="chip camino">En camino</span>
+        <p>El panel del programa como aplicación del teléfono, para quienes lo usan cada semana.</p></article>
+    </div>
+    <p class="nota-final">¿Tienes una idea o una necesidad en tu departamento? Platícala con el pastor o con el Ministerio de Multimedia.</p>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap">
+    <a href="index.html">← Volver al inicio</a>
+    <small>© 2026 IASD Las Lomas · iasdlaslomas.com</small>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var t = document.querySelector('.nav-toggle'), n = document.querySelector('.nav nav');
+  if (!t || !n) return;
+  t.addEventListener('click', function () {
+    var abierto = n.classList.toggle('abierto');
+    t.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+  });
+  n.addEventListener('click', function (e) {
+    if (e.target.closest('a')) { n.classList.remove('abierto'); t.setAttribute('aria-expanded', 'false'); }
+  });
+})();
+</script>
+<!-- Asistente por WhatsApp: botón flotante -->
+<a class="wa-flotante" href="https://wa.me/528134151149?text=Hola" target="_blank" rel="noopener" aria-label="Escríbele al Asistente de la iglesia por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg><span>Escríbenos</span></a>
+<style>
+  .wa-flotante { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 60; display: inline-flex; align-items: center; gap: 10px; height: 56px; min-width: 56px; padding: 0 16px; justify-content: center; border-radius: 999px; background: #25D366; color: #fff; text-decoration: none; font: 600 15px/1 "Hanken Grotesk", system-ui, sans-serif; box-shadow: 0 6px 20px rgba(0,0,0,.22); transition: transform .15s ease, box-shadow .15s ease; }
+  .wa-flotante svg { width: 26px; height: 26px; flex: none; }
+  .wa-flotante span { display: none; }
+  .wa-flotante:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.26); }
+  .wa-flotante:focus-visible { outline: 3px solid #0b3d2a; outline-offset: 3px; }
+  @media (min-width: 820px) { .wa-flotante { padding: 0 20px 0 16px; } .wa-flotante span { display: inline; } }
+  @media (prefers-reduced-motion: reduce) { .wa-flotante { transition: none; } .wa-flotante:hover { transform: none; } }
+  footer::after { content: ""; display: block; height: 64px; }  /* que el botón no tape el pie */
+  @media print { .wa-flotante { display: none; } footer::after { display: none; } }
+</style>
+</body>
+</html>
