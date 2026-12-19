@@ -1,6 +1,24 @@
 {
  "videos": [
   {
+   "id": "SV4cgPRxmUg",
+   "titulo": "Escuela Sabática y Culto Divino | 19 Diciembre 2026",
+   "fecha": "2026-12-13",
+   "cat": "divino"
+  },
+  {
+   "id": "Aqr100mVxgw",
+   "titulo": "Se oye un canto en alta esfera · La luz todavía brilla",
+   "fecha": "2026-12-17",
+   "cat": "especial"
+  },
+  {
+   "id": "jiGoxplnOhI",
+   "titulo": "Venid fieles todos · La luz todavía brilla",
+   "fecha": "2026-12-15",
+   "cat": "especial"
+  },
+  {
    "id": "ug4wO7fhaKs",
    "titulo": "O Come, Emmanuel · La luz todavía brilla",
    "fecha": "2026-12-13",
@@ -11,12 +29,6 @@
    "titulo": "Culto Joven - 2026 - 12 - 19",
    "fecha": "2026-12-13",
    "cat": "joven"
-  },
-  {
-   "id": "SV4cgPRxmUg",
-   "titulo": "Culto Divino - 2026 - 12 - 19",
-   "fecha": "2026-12-13",
-   "cat": "divino"
   },
   {
    "id": "lbndM9qeV-E",
@@ -77,18 +89,6 @@
    "titulo": "La luz todavía brilla · Programa Navideño 2026 | Iglesia Adventista Las Lomas",
    "fecha": "2026-12-06",
    "cat": "especial"
-  },
-  {
-   "id": "kaEvyz3CxNQ",
-   "titulo": "Culto Joven - 2026 - 12 - 12",
-   "fecha": "2026-12-06",
-   "cat": "joven"
-  },
-  {
-   "id": "IW4Yx4eQ7q0",
-   "titulo": "Culto Joven - 2026 - 12 - 05",
-   "fecha": "2026-12-06",
-   "cat": "joven"
   }
  ]
 }
