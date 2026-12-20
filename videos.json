@@ -1,9 +1,33 @@
 {
  "videos": [
   {
+   "id": "_PRy-6EmPa0",
+   "titulo": "Joyous Carols of Christmas (Obertura) · La luz todavía brilla",
+   "fecha": "2026-12-20",
+   "cat": "especial"
+  },
+  {
+   "id": "vkgxTp2GNcs",
+   "titulo": "Culto Joven - 2026 - 12 - 19",
+   "fecha": "2026-12-20",
+   "cat": "joven"
+  },
+  {
+   "id": "CTqNxiRBllo",
+   "titulo": "Culto Joven - 2026 - 12 - 26",
+   "fecha": "2026-12-20",
+   "cat": "joven"
+  },
+  {
+   "id": "CeSlL9vBe-w",
+   "titulo": "Culto Divino - 2026 - 12 - 26",
+   "fecha": "2026-12-20",
+   "cat": "divino"
+  },
+  {
    "id": "SV4cgPRxmUg",
    "titulo": "Escuela Sabática y Culto Divino | 19 Diciembre 2026",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-20",
    "cat": "divino"
   },
   {
@@ -23,12 +47,6 @@
    "titulo": "O Come, Emmanuel · La luz todavía brilla",
    "fecha": "2026-12-13",
    "cat": "especial"
-  },
-  {
-   "id": "vkgxTp2GNcs",
-   "titulo": "Culto Joven - 2026 - 12 - 19",
-   "fecha": "2026-12-13",
-   "cat": "joven"
   },
   {
    "id": "lbndM9qeV-E",
@@ -70,24 +88,6 @@
    "id": "c4fV8IG8Upw",
    "titulo": "Semana de Gratitud - 2026 - 12 - 07",
    "fecha": "2026-12-08",
-   "cat": "especial"
-  },
-  {
-   "id": "9Xfx2QJ7pq0",
-   "titulo": "Ofertorio de flautas · La luz todavía brilla",
-   "fecha": "2026-12-07",
-   "cat": "especial"
-  },
-  {
-   "id": "0SKP4eiddaw",
-   "titulo": "Especial de saxofón · Iglesia Adventista Las Lomas",
-   "fecha": "2026-12-07",
-   "cat": "especial"
-  },
-  {
-   "id": "AERwYaatXSI",
-   "titulo": "La luz todavía brilla · Programa Navideño 2026 | Iglesia Adventista Las Lomas",
-   "fecha": "2026-12-06",
    "cat": "especial"
   }
  ]
