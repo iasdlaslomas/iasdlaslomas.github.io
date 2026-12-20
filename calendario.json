@@ -778,6 +778,547 @@
    "inicio": "2026-12-14",
    "titulo": "Reunión de gratitud de colportores",
    "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-01-02",
+   "titulo": "Día de Oración y Ayuno y sábado en tu comunidad – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-01-07",
+   "titulo": "Diez Días de Oración – AG",
+   "categoria": "asociacion",
+   "fin": "2027-01-16"
+  },
+  {
+   "inicio": "2027-01-19",
+   "titulo": "Junta Escolar ISAR",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-01-21",
+   "titulo": "Junta Escolar IVS",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-01-24",
+   "titulo": "Reunión de Pastores – Zona Noreste",
+   "categoria": "asociacion",
+   "fin": "2027-01-27"
+  },
+  {
+   "inicio": "2027-01-24",
+   "titulo": "Lanzamiento SOS 7 de 7 (Reunión virtual)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-01-30",
+   "titulo": "Capacitación de Líderes Zona Sur",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-02-01",
+   "titulo": "Escuela de Colportaje (La Morita)",
+   "categoria": "asociacion",
+   "fin": "2027-02-05"
+  },
+  {
+   "inicio": "2027-02-06",
+   "titulo": "Lanzamiento Amigos de la Fe (Virtual) – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-02-06",
+   "titulo": "Capacitación de Líderes Zona Metropolitana",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-02-13",
+   "titulo": "Día del Anciano y Encargados de Iglesia – DIA",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-02-14",
+   "titulo": "Día de la Amistad SIEMA (reunión por zonas)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-02-19",
+   "titulo": "Hogar y Matrimonio",
+   "categoria": "asociacion",
+   "fin": "2027-02-20"
+  },
+  {
+   "inicio": "2027-02-23",
+   "titulo": "Junta Escolar ISAR",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-02-25",
+   "titulo": "Junta Escolar IVS",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-02-26",
+   "titulo": "Santa Convocatoria Mayordomía",
+   "categoria": "asociacion",
+   "fin": "2027-02-27"
+  },
+  {
+   "inicio": "2027-03-06",
+   "titulo": "Congreso de Ancianos y SEDA",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-03-08",
+   "titulo": "Evangelismo SEA – UMN",
+   "categoria": "asociacion",
+   "fin": "2027-03-12"
+  },
+  {
+   "inicio": "2027-03-08",
+   "titulo": "Caravana de la Educación – Asociación del Noreste (Virtual)",
+   "categoria": "asociacion",
+   "fin": "2027-03-12"
+  },
+  {
+   "inicio": "2027-03-13",
+   "titulo": "Día de Oración de Educación Adventista – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-03-20",
+   "titulo": "Día Mundial de la Juventud – AG",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-03-26",
+   "titulo": "Camporí de Aventureros",
+   "categoria": "asociacion",
+   "fin": "2027-03-28"
+  },
+  {
+   "inicio": "2027-04-03",
+   "titulo": "Día de Oración y Ayuno y sábado en tu comunidad – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-03",
+   "titulo": "Día Mundial de la Salud",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-04",
+   "titulo": "Laboratorio Vivos en Jesús (La Morita)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-10",
+   "titulo": "Mayordomía Integral",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-10",
+   "titulo": "Reunión de Informe Evangelístico por Zonas (por la tarde)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-11",
+   "titulo": "Impacto Comunitario Montemorelos",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-17",
+   "titulo": "Día del Colportor",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-24",
+   "titulo": "Culto Divino Especial (Vivos en Jesús)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-24",
+   "titulo": "Día de Organización de iglesias – CL",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-27",
+   "titulo": "Junta Escolar ISAR",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-29",
+   "titulo": "Junta Escolar IVS",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-04-30",
+   "titulo": "Camporí de Conquistadores",
+   "categoria": "asociacion",
+   "fin": "2027-05-02"
+  },
+  {
+   "inicio": "2027-05-01",
+   "titulo": "Semana de Evangelismo en GPM – UMN",
+   "categoria": "asociacion",
+   "fin": "2027-05-08"
+  },
+  {
+   "inicio": "2027-05-08",
+   "titulo": "Final de Conexión Bíblica por Distritos (por la tarde)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-05-15",
+   "titulo": "Día del aventurero",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-05-25",
+   "titulo": "Junta Escolar ISAR",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-05-27",
+   "titulo": "Junta Escolar IVS",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-05-29",
+   "titulo": "Final de Conexión Bíblica – Asociación del Noreste (por la tarde)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-05-30",
+   "titulo": "Laboratorio de Escuela Bíblica de Vacaciones",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-06-05",
+   "titulo": "164 aniversario del Mensaje de Salud – DIA",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-06-06",
+   "titulo": "Feria de Especialidades (Zona Sur)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-06-12",
+   "titulo": "Evangelismo Público",
+   "categoria": "asociacion",
+   "fin": "2027-06-19"
+  },
+  {
+   "inicio": "2027-06-19",
+   "titulo": "Final de Conexión Bíblica – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-06-22",
+   "titulo": "Junta Escolar ISAR",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-06-24",
+   "titulo": "Junta Escolar IVS",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-06-25",
+   "titulo": "Retiro Espiritual de Colportores",
+   "categoria": "asociacion",
+   "fin": "2027-06-27"
+  },
+  {
+   "inicio": "2027-06-26",
+   "titulo": "Día de Énfasis del Ministerio de la Mujer",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-06-27",
+   "titulo": "Feria de Especialidades (Zona Metropolitana)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-07-03",
+   "titulo": "Día de Oración y Ayuno y sábado en tu comunidad – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-07-04",
+   "titulo": "Encuentro de Instructores Bíblicos Discipuladores (Virtual) – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-07-05",
+   "titulo": "Concilio Administrativo – SEA",
+   "categoria": "asociacion",
+   "fin": "2027-07-07"
+  },
+  {
+   "inicio": "2027-07-10",
+   "titulo": "Reunión de Informe Evangelístico por Zonas (por la tarde)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-07-11",
+   "titulo": "Campamento de Verano para Menores",
+   "categoria": "asociacion",
+   "fin": "2027-07-17"
+  },
+  {
+   "inicio": "2027-07-17",
+   "titulo": "Instrucción de Niños y Adolescentes Predicadores",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-07-22",
+   "titulo": "Congreso Plantadores de Iglesias y Promotores de Salud – UMN",
+   "categoria": "asociacion",
+   "fin": "2027-07-24"
+  },
+  {
+   "inicio": "2027-07-31",
+   "titulo": "Graduación AUPA",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-08-19",
+   "titulo": "Junta Escolar IVS",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-08-24",
+   "titulo": "Concilio de Evangelismo – Monterrey – UMN",
+   "categoria": "asociacion",
+   "fin": "2027-08-25"
+  },
+  {
+   "inicio": "2027-08-28",
+   "titulo": "Día Mundial de Prevención del Abuso",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-08-28",
+   "titulo": "Semana de Publicaciones – UMN",
+   "categoria": "asociacion",
+   "fin": "2027-09-04"
+  },
+  {
+   "inicio": "2027-09-04",
+   "titulo": "Día de Organización de iglesias – CL",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-09-10",
+   "titulo": "Camporí de Guías Mayores",
+   "categoria": "asociacion",
+   "fin": "2027-09-12"
+  },
+  {
+   "inicio": "2027-09-18",
+   "titulo": "Evangelismo Digital – GEMA",
+   "categoria": "asociacion",
+   "fin": "2027-09-25"
+  },
+  {
+   "inicio": "2027-09-18",
+   "titulo": "Día del Conquistador – AG",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-09-25",
+   "titulo": "Congreso Una Voz 27",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-09-28",
+   "titulo": "Junta Escolar ISAR",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-09-30",
+   "titulo": "Junta Escolar IVS",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-02",
+   "titulo": "Día de Oración y Ayuno y sábado en tu comunidad – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-02",
+   "titulo": "Día del Maestro Adventista – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-02",
+   "titulo": "Una Voz 27 – Niños y Adolescentes",
+   "categoria": "asociacion",
+   "fin": "2027-10-09"
+  },
+  {
+   "inicio": "2027-10-03",
+   "titulo": "Inicio de Recolección",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-09",
+   "titulo": "Reunión de Informe Evangelístico por Zonas (por la tarde)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-10",
+   "titulo": "Día de la Familia Ministerial",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-16",
+   "titulo": "Semana del Espíritu de Profecía",
+   "categoria": "asociacion",
+   "fin": "2027-10-23"
+  },
+  {
+   "inicio": "2027-10-16",
+   "titulo": "FESJA Noreste",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-17",
+   "titulo": "Carrera Alas del Conocimiento",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-23",
+   "titulo": "Sábado de la Creación",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-23",
+   "titulo": "Certificación del Ministerio Infantil (por la tarde)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-24",
+   "titulo": "Certificación de Clubes",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-26",
+   "titulo": "Junta Escolar ISAR",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-28",
+   "titulo": "Junta Escolar IVS",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-30",
+   "titulo": "Día del Niño Adventista",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-10-31",
+   "titulo": "Certificación de Clubes Zona Sur",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-11-02",
+   "titulo": "Operación Bálsamo – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-11-06",
+   "titulo": "Evangelismo Conexión Bíblica (Zona Metropolitana)",
+   "categoria": "asociacion",
+   "fin": "2027-11-13"
+  },
+  {
+   "inicio": "2027-11-13",
+   "titulo": "Campaña Digital UnaVoz27 – UMN",
+   "categoria": "asociacion",
+   "fin": "2027-11-20"
+  },
+  {
+   "inicio": "2027-11-13",
+   "titulo": "Final de Conexión Bíblica – Monterrey",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-11-14",
+   "titulo": "Sesión Informativa de la Asociación del Noreste (por la tarde)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-11-18",
+   "titulo": "Junta Directiva de Fin de Año – Asociación del Noreste",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-11-20",
+   "titulo": "Certificación del Ministerio de la Mujer",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-11-23",
+   "titulo": "Junta Escolar ISAR",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-11-25",
+   "titulo": "Junta Escolar IVS",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-11-27",
+   "titulo": "Amigos de la Fe",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-12-04",
+   "titulo": "Congreso de Mayordomía",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-12-05",
+   "titulo": "Semana de Mayordomía y Gratitud",
+   "categoria": "asociacion",
+   "fin": "2027-12-11"
+  },
+  {
+   "inicio": "2027-12-06",
+   "titulo": "Semana de Misiones – Colegios",
+   "categoria": "asociacion",
+   "fin": "2027-12-11"
+  },
+  {
+   "inicio": "2027-12-11",
+   "titulo": "Operación Emmanuel – UMN",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-12-11",
+   "titulo": "Líderes y Embajadores de la Salud",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-12-12",
+   "titulo": "Cena Navideña (Familias Ministeriales)",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-12-13",
+   "titulo": "Cena Navideña de Colportores",
+   "categoria": "asociacion"
+  },
+  {
+   "inicio": "2027-12-17",
+   "titulo": "Congreso AUPA",
+   "categoria": "asociacion",
+   "fin": "2027-12-19"
   }
  ],
  "recurrentes": [
