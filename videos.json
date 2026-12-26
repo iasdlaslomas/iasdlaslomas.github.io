@@ -1,6 +1,18 @@
 {
  "videos": [
   {
+   "id": "Rep-YzUlecE",
+   "titulo": "Escuela Sabática y Culto Divino | 26 Diciembre 2026",
+   "fecha": "2026-12-26",
+   "cat": "divino"
+  },
+  {
+   "id": "Cg2UkguGNEg",
+   "titulo": "Noche de paz · La luz todavía brilla",
+   "fecha": "2026-12-24",
+   "cat": "especial"
+  },
+  {
    "id": "_PRy-6EmPa0",
    "titulo": "Joyous Carols of Christmas (Obertura) · La luz todavía brilla",
    "fecha": "2026-12-20",
@@ -76,18 +88,6 @@
    "id": "cr6JNse-XN0",
    "titulo": "Joyous Carols of Christmas (repetición) · La luz todavía brilla",
    "fecha": "2026-12-09",
-   "cat": "especial"
-  },
-  {
-   "id": "I28rh01AdIs",
-   "titulo": "Semana de Gratitud - 2026 - 12 - 08",
-   "fecha": "2026-12-09",
-   "cat": "especial"
-  },
-  {
-   "id": "c4fV8IG8Upw",
-   "titulo": "Semana de Gratitud - 2026 - 12 - 07",
-   "fecha": "2026-12-08",
    "cat": "especial"
   }
  ]
