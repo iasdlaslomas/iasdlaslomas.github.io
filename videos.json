@@ -1,9 +1,21 @@
 {
  "videos": [
   {
+   "id": "oZNVOU8GW4E",
+   "titulo": "Culto Joven - 2027 - 01 - 02",
+   "fecha": "2026-12-27",
+   "cat": "joven"
+  },
+  {
+   "id": "8xhCbfTm6-Y",
+   "titulo": "Culto Divino - 2027 - 01 - 02",
+   "fecha": "2026-12-27",
+   "cat": "divino"
+  },
+  {
    "id": "Rep-YzUlecE",
    "titulo": "Escuela Sabática y Culto Divino | 26 Diciembre 2026",
-   "fecha": "2026-12-26",
+   "fecha": "2026-12-27",
    "cat": "divino"
   },
   {
@@ -76,18 +88,6 @@
    "id": "fskcTZm688A",
    "titulo": "Semana de Gratitud - 2026 - 12 - 10",
    "fecha": "2026-12-11",
-   "cat": "especial"
-  },
-  {
-   "id": "WvBr270vQl0",
-   "titulo": "Semana de Gratitud - 2026 - 12 - 09",
-   "fecha": "2026-12-10",
-   "cat": "especial"
-  },
-  {
-   "id": "cr6JNse-XN0",
-   "titulo": "Joyous Carols of Christmas (repetición) · La luz todavía brilla",
-   "fecha": "2026-12-09",
    "cat": "especial"
   }
  ]
