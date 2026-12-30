@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Pruebas del generador
+        run: python3 -m unittest discover -s tests -p "test_escuela.py"
       - name: Generar escuela.json desde la API de Sabbath School
         run: python3 .github/escuela.py
       - name: Publicar si cambio

@@ -223,6 +223,8 @@
 
   .nota { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); align-items: center; justify-content: space-between; background: var(--bg-tinted); border-left: var(--line-bold) solid var(--accent); padding: var(--space-4) var(--space-5); margin-top: var(--space-6); color: var(--ink-soft); font-size: var(--text-sm); }
   .nota a { color: var(--accent-press); font-weight: 600; }
+  #l-aviso { display: block; margin: 0 0 var(--space-4); }
+  #l-aviso[hidden] { display: none; }
 
   :focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
 
@@ -300,7 +302,11 @@
 
 <section id="leccion" style="padding-top: 0;">
   <div class="wrap">
-    <span class="kicker" id="l-kicker">Esta semana</span>
+    <p id="l-aviso" class="nota" role="status" hidden>
+      No tenemos aún la lección vigente en esta página.
+      <a href="https://www.sabbath.school/LessonBook?lang=2" target="_blank" rel="noopener">Consulta la guía oficial actual</a>.
+    </p>
+    <span class="kicker" id="l-kicker">Lección</span>
     <h2 class="sec" id="l-encabezado">Lección de la semana</h2>
     <div class="semana">
       <div class="principal">
@@ -416,7 +422,7 @@
   var PLAY = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>';
   var PAUSA = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3.5" y="2.5" width="3" height="11"/><rect x="9.5" y="2.5" width="3" height="11"/></svg>';
   var $ = function (id) { return document.getElementById(id); };
-  var lecciones = [], actual = 0;
+  var lecciones = [], actual = -1;
   var audio = $('r-audio'), botonSonando = null;
   // Lector: el texto de cada día se pide en vivo a la API oficial (no se copia al sitio).
   var API = 'https://sabbath-school.adventech.io/api/v2/es/quarterlies/';
@@ -425,7 +431,12 @@
   function dos(n) { return String(n).padStart(2, '0'); }
 
   function aFecha(s) { return new Date(s + 'T12:00:00'); }
-  function hoyISO() { var d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function hoyISO() {
+    var partes = new Intl.DateTimeFormat('en', { timeZone: 'America/Monterrey', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+    var fecha = {};
+    partes.forEach(function (p) { fecha[p.type] = p.value; });
+    return fecha.year + '-' + fecha.month + '-' + fecha.day;
+  }
   function larga(s) { var d = aFecha(s); return DIAS[d.getDay()] + ' ' + d.getDate() + ' de ' + MESES[d.getMonth()]; }
   function seguro(url, prefijo) { return typeof url === 'string' && url.indexOf(prefijo) === 0 && !/["'()\\\s<>]/.test(url); }
 
@@ -442,7 +453,7 @@
 
   function pintarLeccion(i) {
     var l = lecciones[i], hoy = hoyISO();
-    var esActual = i === actual;
+    var esActual = i === actual && l.inicio <= hoy && l.clase >= hoy;
     $('l-kicker').textContent = esActual ? 'Esta semana' : (l.clase < hoy ? 'Lección anterior' : 'Próxima lección');
     $('l-encabezado').textContent = 'Lección ' + l.n + ': ' + l.titulo;
     $('temario-actual').textContent = (esActual ? 'Esta semana · ' : '') + 'Lección ' + l.n + ' de ' + lecciones.length + ': ' + l.titulo;
@@ -658,12 +669,14 @@
       })();
       if (seguro(t.portada, 'https://sabbath-school.adventech.io/')) { $('t-portada').src = t.portada; $('t-portada').alt = 'Portada del trimestre: ' + t.titulo; }
       else $('t-portada').hidden = true;
-      // La lección vigente es la primera cuya clase (sábado) es hoy o después.
+      // La lección vigente abarca el día de estudio o el sábado de su clase.
+      // Si todos los datos están vencidos, ningún elemento recibe la etiqueta "Esta semana".
       var hoy = hoyISO();
-      actual = lecciones.findIndex(function (l) { return l.clase >= hoy; });
-      if (actual < 0) actual = lecciones.length - 1;
+      actual = lecciones.findIndex(function (l) { return l.inicio <= hoy && l.clase >= hoy; });
+      $('l-aviso').hidden = actual >= 0;
       pintarLista();
-      pintarLeccion(actual);
+      var siguiente = lecciones.findIndex(function (l) { return l.clase >= hoy; });
+      pintarLeccion(actual >= 0 ? actual : (siguiente >= 0 ? siguiente : lecciones.length - 1));
     })
     .catch(function () {
       $('t-titulo').textContent = 'No pudimos cargar la lección';

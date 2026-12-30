@@ -12,15 +12,20 @@ import html
 import json
 import re
 import urllib.request
-from datetime import date, datetime, timedelta
+from datetime import datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
 
 API = "https://sabbath-school.adventech.io/api/v2/es"
 LEER = "https://www.sabbath.school/Lesson?lang=2&year={a}&quarter={t}&lesson={n}"
 
 
 def get(ruta):
-    with urllib.request.urlopen(f"{API}/{ruta}", timeout=30) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(f"{API}/{ruta}", timeout=30) as r:
+            return json.load(r)
+    except (OSError, ValueError) as exc:
+        raise RuntimeError(f"No se pudo obtener JSON de {ruta}: {exc}") from exc
 
 
 def iso(s):
@@ -48,24 +53,66 @@ def trimestre_actual(hoy):
     adultos.sort(key=lambda q: iso(q["start_date"]))
     # Sigue vigente hasta el sábado de su última clase (el día después de end_date).
     for q in adultos:
-        if iso(q["end_date"]) + timedelta(days=1) >= hoy:
+        if iso(q["start_date"]) <= hoy <= iso(q["end_date"]) + timedelta(days=1):
             return q["id"]
-    return adultos[-1]["id"]
+    raise RuntimeError(f"No hay trimestre de adultos vigente para {hoy}")
 
 
-def main():
-    hoy = date.today()
+def cache_multimedia(qid, archivo):
+    # No reutilizar medios de un trimestre distinto (los números de lección se repiten).
+    try:
+        previo = json.loads(Path(archivo).read_text(encoding="utf-8"))
+        if previo["trimestre"]["id"] != qid:
+            return {}, {}
+        audios = {}
+        videos = {}
+        for l in previo["lecciones"]:
+            n = int(l["n"])
+            videos[n] = l.get("videos", [])
+            for d in l.get("dias", []):
+                if d.get("audio"):
+                    audios[(n, d["fecha"])] = d["audio"]
+        return audios, videos
+    except (OSError, ValueError, TypeError, KeyError):
+        return {}, {}
+
+
+def mapa_audios(datos):
+    if not isinstance(datos, list):
+        raise ValueError("se esperaba una lista de audios")
+    return {a["target"]: a["src"] for a in datos}
+
+
+def mapa_videos(datos):
+    if not isinstance(datos, list):
+        raise ValueError("se esperaba una lista de canales de video")
+    videos = {}
+    for canal in datos:
+        for c in canal.get("clips", []):
+            videos.setdefault(c["target"], []).append(
+                {"autor": canal["artist"], "src": c["src"], "miniatura": c.get("thumbnail")})
+    return videos
+
+
+def medio_opcional(qid, nombre, transformar):
+    try:
+        return transformar(get(f"quarterlies/{qid}/{nombre}.json"))
+    except (RuntimeError, OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
+        # Un fallo de un medio opcional no debe bloquear la lección ni el otro medio.
+        print(f"::warning title=Escuela Sabática::{nombre}.json no disponible para {qid}: {exc}")
+        return None
+
+
+def main(hoy=None, archivo="escuela.json"):
+    hoy = hoy or datetime.now(ZoneInfo("America/Monterrey")).date()
     qid = trimestre_actual(hoy)
     anio, num = int(qid[:4]), int(qid[5:])
     data = get(f"quarterlies/{qid}/index.json")
     q = data["quarterly"]
 
-    audios = {a["target"]: a["src"] for a in get(f"quarterlies/{qid}/audio.json")}
-    videos = {}
-    for canal in get(f"quarterlies/{qid}/video.json"):
-        for c in canal.get("clips", []):
-            videos.setdefault(c["target"], []).append(
-                {"autor": canal["artist"], "src": c["src"], "miniatura": c.get("thumbnail")})
+    prev_audios, prev_videos = cache_multimedia(qid, archivo)
+    audios = medio_opcional(qid, "audio", mapa_audios)
+    videos = medio_opcional(qid, "video", mapa_videos)
 
     lecciones = []
     for l in data["lessons"]:
@@ -87,10 +134,16 @@ def main():
             "dias": [{
                 "fecha": iso(d["date"]).isoformat(),
                 "titulo": titulo_dia(d["title"]),
-                "audio": audios.get(f"es/{qid}/{l['id']}/{d['id']}"),
+                "audio": (prev_audios.get((n, iso(d["date"]).isoformat())) if audios is None
+                          else audios.get(f"es/{qid}/{l['id']}/{d['id']}")),
             } for d in lec["days"]],
-            "videos": videos.get(f"es/{qid}/{l['id']}", []),
+            "videos": (prev_videos.get(n, []) if videos is None
+                       else videos.get(f"es/{qid}/{l['id']}", [])),
         })
+
+    # Un índice vacío, incompleto o vencido no debe reemplazar la guía publicada.
+    if not any(l["inicio"] <= hoy.isoformat() <= l["clase"] and l["dias"] for l in lecciones):
+        raise RuntimeError(f"Sin lección vigente utilizable en {qid} para {hoy}")
 
     salida = {
         "trimestre": {
@@ -104,8 +157,14 @@ def main():
         },
         "lecciones": lecciones,
     }
-    with open("escuela.json", "w", encoding="utf-8") as f:
-        json.dump(salida, f, ensure_ascii=False, indent=1)
+    destino = Path(archivo)
+    temporal = destino.with_suffix(destino.suffix + ".tmp")
+    try:
+        with temporal.open("w", encoding="utf-8") as f:
+            json.dump(salida, f, ensure_ascii=False, indent=1)
+        temporal.replace(destino)
+    finally:
+        temporal.unlink(missing_ok=True)
     print(f"escuela.json: {qid} · {q['title']} · {len(lecciones)} lecciones")
 
 

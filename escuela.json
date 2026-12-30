@@ -1,1035 +1,637 @@
 {
  "trimestre": {
-  "id": "2026-04",
-  "anio": 2026,
-  "numero": 4,
-  "titulo": "El don de profecía",
-  "fechas": "Octubre · Noviembre · Diciembre 2026",
-  "descripcion": "Los neurocientíficos han comenzado a comprender la maravillosa facilidad con la que los bebés humanos adquieren el lenguaje. A los 6 meses, un bebé puede comprender los sonidos que componen las palabras de cualquiera de los más de 7 000 idiomas hablados. Si se los expone a una segunda lengua, también pueden adquirirla. Durante este período se abre una misteriosa puerta mental que permite a los bebés distinguir los aproximadamente 40 sonidos que generalmente componen una lengua materna de los 800 sonidos diferentes que pueden percibir al nacer. Pero eso requiere hablarles, como si se tratara de clases de fonética para recién nacidos.",
-  "portada": "https://sabbath-school.adventech.io/api/v1/es/quarterlies/2026-04/cover.png"
+  "id": "2027-01",
+  "anio": 2027,
+  "numero": 1,
+  "titulo": "Grandes profecías apocalípticas",
+  "fechas": "Enero · Febrero · Marzo 2027",
+  "descripcion": "Este año se cumple un aniversario especial, pero no el de la fundación de una nación, el fin de una guerra o un gran logro científico. Por muy importantes que puedan ser esas conmemoraciones, palidecen en comparación con el aniversario número 2000 del bautismo de Jesús (ver Mat. 3:13-17; Mar. 1:9-11; Luc. 3:21-22), que manifestó públicamente su ungimiento como el Mesías, por medio de cuyo ministerio, muerte y resurrección «fuimos reconciliados con Dios» (Rom. 5:10), y que recibimos la seguridad de la vida eterna en un mundo donde ya no existirá el dolor y sufrimiento que empañan nuestra dicha en esta tierra.",
+  "portada": "https://sabbath-school.adventech.io/api/v1/es/quarterlies/2027-01/cover.png"
  },
  "lecciones": [
   {
    "n": 1,
-   "titulo": "El Creador habla",
-   "inicio": "2026-09-26",
-   "fin": "2026-10-02",
-   "clase": "2026-10-03",
-   "memorizar": "«En el pasado, Dios habló muchas veces y de muchas maneras a nuestros padres mediante los profetas; pero en estos últimos días nos habló por su Hijo, a quien constituyó heredero de todo, por medio de quien hizo el universo» (Heb. 1:1-2).",
-   "lecturas": "Génesis 1:27-28; 3:1-8; Lucas 15:11-32; Génesis 3:14-24; Éxodo 19:16-22; Juan 10:27-30",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=1",
+   "titulo": "La interpretación de las profecías apocalípticas",
+   "inicio": "2026-12-26",
+   "fin": "2027-01-01",
+   "clase": "2027-01-02",
+   "memorizar": "«El misterio que el rey demanda, ni sabios, ni astrólogos, ni magos, ni adivinos lo pueden revelar. Pero hay un Dios en el cielo que revela los misterios. Él ha mostrado al rey Nabucodonosor lo que ha de suceder en los últimos días» (Dan. 2:27-28).",
+   "lecturas": "Daniel 2:28; Mateo 24:15-16; 2 Tesalonicenses 2:3-8; Lucas 24:27",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=1",
    "dias": [
     {
-     "fecha": "2026-09-26",
-     "titulo": "El Creador Habla",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/d6bf3034c8036a3e1e78983eabcf3930c2595b22ec50ffdc923a095904635c4c/d6bf3034c8036a3e1e78983eabcf3930c2595b22ec50ffdc923a095904635c4c.mp3"
+     "fecha": "2026-12-26",
+     "titulo": "La Interpretación de las Profecías Apocalípticas",
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2027-01/1f44ff6c0f2fe2b1870a4023ab3c642eb5971047a42d0dafec16cd7c480dccf6/1f44ff6c0f2fe2b1870a4023ab3c642eb5971047a42d0dafec16cd7c480dccf6.mp3"
     },
     {
-     "fecha": "2026-09-27",
-     "titulo": "La Comunicación en el Edén",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/70125ab366ebbf50817dbf492624828cf2a5a06802fbd91ba20b26840bc3567b/70125ab366ebbf50817dbf492624828cf2a5a06802fbd91ba20b26840bc3567b.mp3"
+     "fecha": "2026-12-27",
+     "titulo": "Resumen Histórico",
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2027-01/341cca2e43b0f6ae84fcb05968bffd9487e6a24a8669950f30a2ca7b0a38e8e2/341cca2e43b0f6ae84fcb05968bffd9487e6a24a8669950f30a2ca7b0a38e8e2.mp3"
     },
     {
-     "fecha": "2026-09-28",
-     "titulo": "Escondiéndose de Dios",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/788e556a46f73f2d86864399c2a8de9b5c1a7f4eea28ac7b146b0480e3a42195/788e556a46f73f2d86864399c2a8de9b5c1a7f4eea28ac7b146b0480e3a42195.mp3"
+     "fecha": "2026-12-28",
+     "titulo": "El Método de Interpretación Empleado por Jesús",
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2027-01/12186f697de7eebe35768272f1d299cdadcb67ca47a41aa36568a4a05ec07f16/12186f697de7eebe35768272f1d299cdadcb67ca47a41aa36568a4a05ec07f16.mp3"
     },
     {
-     "fecha": "2026-09-29",
-     "titulo": "Dios Busca a la Humanidad",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/8efa944d58ef4a47b9ce6df6bae96d871ef392f84b2f2ddd065769ba19cc12d7/8efa944d58ef4a47b9ce6df6bae96d871ef392f84b2f2ddd065769ba19cc12d7.mp3"
+     "fecha": "2026-12-29",
+     "titulo": "La Interpretación de los Símbolos (Dan. 2:38; 8:21; Apoc. 12:9; 17:15)",
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2027-01/ad5fedf5961946b30df49cc4b4b414259425c9c055176ae85cfb70b5cf5e2d12/ad5fedf5961946b30df49cc4b4b414259425c9c055176ae85cfb70b5cf5e2d12.mp3"
     },
     {
-     "fecha": "2026-09-30",
-     "titulo": "Expulsados del Jardín",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/7fc01fb95b8849519f477ff6179b6571caf78314bba03519e8bf856898cd6f27/7fc01fb95b8849519f477ff6179b6571caf78314bba03519e8bf856898cd6f27.mp3"
+     "fecha": "2026-12-30",
+     "titulo": "La Opinión de Pablo Acerca de la Profecía",
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2027-01/7de05cff18d70559bc93467556fd93aa3052f95eb2d65e0da96b8fc0b708e132/7de05cff18d70559bc93467556fd93aa3052f95eb2d65e0da96b8fc0b708e132.mp3"
     },
     {
-     "fecha": "2026-10-01",
-     "titulo": "El Pueblo Vocero de Dios",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/fcce0c2261bc04aa75012a26fdf6f03fcb94caa9f9c897a914030e4ec648cbad/fcce0c2261bc04aa75012a26fdf6f03fcb94caa9f9c897a914030e4ec648cbad.mp3"
+     "fecha": "2026-12-31",
+     "titulo": "La Interpretación Centrada en Cristo (Luc. 24:27; Juan 5:39)",
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2027-01/ec07f07b5f135e05baead0b268407f2ca31518d55db3cac949544f42f5e477ec/ec07f07b5f135e05baead0b268407f2ca31518d55db3cac949544f42f5e477ec.mp3"
     },
     {
-     "fecha": "2026-10-02",
-     "titulo": "Elena de White",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/eafbb416b7101d7d4ddd66de1dec7658a4e9e0278187e68f11814a8810f8da04/eafbb416b7101d7d4ddd66de1dec7658a4e9e0278187e68f11814a8810f8da04.mp3"
+     "fecha": "2027-01-01",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": "https://sabbath-school-media.adventech.io/audio/es/2027-01/3642bb7cfa1de3b564cff2975729c40008d92406cbe3743ad1339b8a522e231a/3642bb7cfa1de3b564cff2975729c40008d92406cbe3743ad1339b8a522e231a.mp3"
     }
    ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/50eef0936f07eb9473da0a36ec10f48936189be9a0e59e015767ced18eb34145/50eef0936f07eb9473da0a36ec10f48936189be9a0e59e015767ced18eb34145.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/50eef0936f07eb9473da0a36ec10f48936189be9a0e59e015767ced18eb34145/thumb/50eef0936f07eb9473da0a36ec10f48936189be9a0e59e015767ced18eb34145.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/22a0c8a6b55df729a3e914ca781d44fef1e17152d9e57ca71e5a0f612518ba7f/22a0c8a6b55df729a3e914ca781d44fef1e17152d9e57ca71e5a0f612518ba7f.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/22a0c8a6b55df729a3e914ca781d44fef1e17152d9e57ca71e5a0f612518ba7f/thumb/22a0c8a6b55df729a3e914ca781d44fef1e17152d9e57ca71e5a0f612518ba7f.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/fc36d90eaf13cb51b56bed5dbb2d086d7c445411779a6a3041fa3443026ca16a/fc36d90eaf13cb51b56bed5dbb2d086d7c445411779a6a3041fa3443026ca16a.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/fc36d90eaf13cb51b56bed5dbb2d086d7c445411779a6a3041fa3443026ca16a/thumb/fc36d90eaf13cb51b56bed5dbb2d086d7c445411779a6a3041fa3443026ca16a.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/21b8ea68954b5256e4d63d3bc4bcb82ac830fbee3495fee2cc1dcb8be6514c2e/21b8ea68954b5256e4d63d3bc4bcb82ac830fbee3495fee2cc1dcb8be6514c2e.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/21b8ea68954b5256e4d63d3bc4bcb82ac830fbee3495fee2cc1dcb8be6514c2e/thumb/21b8ea68954b5256e4d63d3bc4bcb82ac830fbee3495fee2cc1dcb8be6514c2e.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/23dd922b3748086696bcb81bc22e7714e45331e0dae78e02c833a4a4f3f841e0/23dd922b3748086696bcb81bc22e7714e45331e0dae78e02c833a4a4f3f841e0.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/23dd922b3748086696bcb81bc22e7714e45331e0dae78e02c833a4a4f3f841e0/thumb/23dd922b3748086696bcb81bc22e7714e45331e0dae78e02c833a4a4f3f841e0.webp"
-    },
-    {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/a6fef52affb111c407b63b970745ac56460ca318a91a939859693f8931428c4d/a6fef52affb111c407b63b970745ac56460ca318a91a939859693f8931428c4d.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/a6fef52affb111c407b63b970745ac56460ca318a91a939859693f8931428c4d/thumb/a6fef52affb111c407b63b970745ac56460ca318a91a939859693f8931428c4d.webp"
-    }
-   ]
+   "videos": []
   },
   {
    "n": 2,
-   "titulo": "El llamado de un profeta",
-   "inicio": "2026-10-03",
-   "fin": "2026-10-09",
-   "clase": "2026-10-10",
-   "memorizar": "«Después oí la voz del Señor, que dijo: “¿A quién enviaré? ¿Quién irá de nuestra parte?”. Entonces respondí: “Aquí estoy, envíame a mí”» (Isa. 6:8).",
-   "lecturas": "Génesis 15:6; Gálatas 3:6-9; 1 Reyes 18:19-39; Isaías 53; Daniel 2:46-48; Marcos 1:2-5; Mateo 11:1-6",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=2",
+   "titulo": "El ABC de las profecías apocalípticas (Dan. 2 y 7)",
+   "inicio": "2027-01-02",
+   "fin": "2027-01-08",
+   "clase": "2027-01-09",
+   "memorizar": "«Y el reino, el dominio y la majestad de los reinos debajo de todo el cielo serán dados al pueblo de los santos del Altísimo, cuyo reino es reino eterno; y todos los dominios le servirán y obedecerán» (Dan. 7:27).",
+   "lecturas": "Daniel 2 y 7",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=2",
    "dias": [
     {
-     "fecha": "2026-10-03",
-     "titulo": "El Llamado de un Profeta",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/a2fdd37f4ae762023ceadfe71d29017f60dc83e979f4f49d9b932ec23a707334/a2fdd37f4ae762023ceadfe71d29017f60dc83e979f4f49d9b932ec23a707334.mp3"
+     "fecha": "2027-01-02",
+     "titulo": "El ABC de las Profecías Apocalípticas (Dan. 2 y 7)",
+     "audio": null
     },
     {
-     "fecha": "2026-10-04",
-     "titulo": "Abraham, el Defensor del Pacto",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/cfe8d4ef3aed6d997b502b42152f88f684e4926403b978e335fd073595247be7/cfe8d4ef3aed6d997b502b42152f88f684e4926403b978e335fd073595247be7.mp3"
+     "fecha": "2027-01-03",
+     "titulo": "Dos Visiones Paralelas",
+     "audio": null
     },
     {
-     "fecha": "2026-10-05",
-     "titulo": "El Mensaje de Elías",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/2c6931708471fc62b1a5e3d8039248a8bc86d4cd97b63b570824ce2af8337708/2c6931708471fc62b1a5e3d8039248a8bc86d4cd97b63b570824ce2af8337708.mp3"
+     "fecha": "2027-01-04",
+     "titulo": "La Cuarta Bestia",
+     "audio": null
     },
     {
-     "fecha": "2026-10-06",
-     "titulo": "Isaías, el Profeta Precursor del Evangelio",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/ee3698bdfb7dab8ef10af833ac31ee2a883fab815ed1ee2224e693334fa4c113/ee3698bdfb7dab8ef10af833ac31ee2a883fab815ed1ee2224e693334fa4c113.mp3"
+     "fecha": "2027-01-05",
+     "titulo": "El Cuerno Pequeño: Parte 1",
+     "audio": null
     },
     {
-     "fecha": "2026-10-07",
-     "titulo": "Daniel, el Profeta Fiel",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/1a5b3e516b5adc8e8047a03df2df09ed165ff6dfba9c2ed5b0568a286889e4d3/1a5b3e516b5adc8e8047a03df2df09ed165ff6dfba9c2ed5b0568a286889e4d3.mp3"
+     "fecha": "2027-01-06",
+     "titulo": "El Cuerno Pequeño: Parte 2",
+     "audio": null
     },
     {
-     "fecha": "2026-10-08",
-     "titulo": "Juan el Bautista y la Preparación de un Pueblo",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/1650b9279ca771954bdf5fab330c0285035ffa593017ac935280e13323cc5d6b/1650b9279ca771954bdf5fab330c0285035ffa593017ac935280e13323cc5d6b.mp3"
+     "fecha": "2027-01-07",
+     "titulo": "La Primera Profecía Apocalíptica Acerca del Tiempo",
+     "audio": null
     },
     {
-     "fecha": "2026-10-09",
-     "titulo": "Llamados al Ministerio Profético",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/38ffabff5d9e5a2dc9f2a869e0cbfc532ad651d4478b06d64d2c330ba9a411ef/38ffabff5d9e5a2dc9f2a869e0cbfc532ad651d4478b06d64d2c330ba9a411ef.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/36f256df7d7fd8e430bceb7ceb550123f4b85e37185bc4d761c7a589dc0e8eef/36f256df7d7fd8e430bceb7ceb550123f4b85e37185bc4d761c7a589dc0e8eef.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/36f256df7d7fd8e430bceb7ceb550123f4b85e37185bc4d761c7a589dc0e8eef/thumb/36f256df7d7fd8e430bceb7ceb550123f4b85e37185bc4d761c7a589dc0e8eef.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/a140e599b7533c328fff01f4560685a4ce3af510b69087657f778dcda84cc4f4/a140e599b7533c328fff01f4560685a4ce3af510b69087657f778dcda84cc4f4.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/a140e599b7533c328fff01f4560685a4ce3af510b69087657f778dcda84cc4f4/thumb/a140e599b7533c328fff01f4560685a4ce3af510b69087657f778dcda84cc4f4.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/4bfa8ae2e0dec8858001040ceaf536c35eee5e0b50bcdd807bca950f87630274/4bfa8ae2e0dec8858001040ceaf536c35eee5e0b50bcdd807bca950f87630274.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/4bfa8ae2e0dec8858001040ceaf536c35eee5e0b50bcdd807bca950f87630274/thumb/4bfa8ae2e0dec8858001040ceaf536c35eee5e0b50bcdd807bca950f87630274.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/8a013bd869488129f629f21f295a4f1755fffd7f5926b01be1c7b33e5789f503/8a013bd869488129f629f21f295a4f1755fffd7f5926b01be1c7b33e5789f503.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/8a013bd869488129f629f21f295a4f1755fffd7f5926b01be1c7b33e5789f503/thumb/8a013bd869488129f629f21f295a4f1755fffd7f5926b01be1c7b33e5789f503.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/b9290344cbb8a7fe401fd1c096ad16853740407c5baf7308e7f94255b424f84a/b9290344cbb8a7fe401fd1c096ad16853740407c5baf7308e7f94255b424f84a.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/b9290344cbb8a7fe401fd1c096ad16853740407c5baf7308e7f94255b424f84a/thumb/b9290344cbb8a7fe401fd1c096ad16853740407c5baf7308e7f94255b424f84a.webp"
-    },
-    {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/39d28dee8f932a6c281393002614b4e5f009f3c0a7dd80465073eafb07f5eb46/39d28dee8f932a6c281393002614b4e5f009f3c0a7dd80465073eafb07f5eb46.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/39d28dee8f932a6c281393002614b4e5f009f3c0a7dd80465073eafb07f5eb46/thumb/39d28dee8f932a6c281393002614b4e5f009f3c0a7dd80465073eafb07f5eb46.webp"
-    }
-   ]
-  },
-  {
-   "n": 3,
-   "titulo": "Profetas del Antiguo Testamento",
-   "inicio": "2026-10-10",
-   "fin": "2026-10-16",
-   "clase": "2026-10-17",
-   "memorizar": "«Josafat se puso en pie y dijo: “Óiganme, Judá y habitantes de Jerusalén: crean al Señor su Dios y estarán seguros; crean a sus profetas y serán prosperados”» (2 Crón. 20:20).",
-   "lecturas": "Santiago 5:17-18; 1 Reyes 19:1-16; 22:1-14; Éxodo 15:20; 2 Reyes 22:11-14; Jeremías 14:1-15",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=3",
-   "dias": [
-    {
-     "fecha": "2026-10-10",
-     "titulo": "Profetas del Antiguo Testamento",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/7185b379e180fadd76cfcbcc3b3f51fe2083b7b9562eb9d4673b4e601ef3afb0/7185b379e180fadd76cfcbcc3b3f51fe2083b7b9562eb9d4673b4e601ef3afb0.mp3"
-    },
-    {
-     "fecha": "2026-10-11",
-     "titulo": "La Humanidad de los Profetas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/0e68868376a60c701cae54ee5465d97afc00a6f1faae4c7b255235bd300bc3c9/0e68868376a60c701cae54ee5465d97afc00a6f1faae4c7b255235bd300bc3c9.mp3"
-    },
-    {
-     "fecha": "2026-10-12",
-     "titulo": "Identificando a los Verdaderos Profetas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/f220608c14adb68037f5e02a5171abb3fbd8c4c66c9f478c70911eacfb2b9f48/f220608c14adb68037f5e02a5171abb3fbd8c4c66c9f478c70911eacfb2b9f48.mp3"
-    },
-    {
-     "fecha": "2026-10-13",
-     "titulo": "Funciones de los Profetas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/92b32e4065a64f4c08fb80c9a4b36255a8ba126ccc6362b4667faa3912492ff7/92b32e4065a64f4c08fb80c9a4b36255a8ba126ccc6362b4667faa3912492ff7.mp3"
-    },
-    {
-     "fecha": "2026-10-14",
-     "titulo": "Mujeres Profetas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/4a9b08d51aeaadaf8ee9817791ee253a2c4ca18f43bd9c8b7b3ab344579d548a/4a9b08d51aeaadaf8ee9817791ee253a2c4ca18f43bd9c8b7b3ab344579d548a.mp3"
-    },
-    {
-     "fecha": "2026-10-15",
-     "titulo": "Falsos Profetas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/32a6446bc198086caa8190df3462fb14ae3f98362a0be03d4874b0af7cb70795/32a6446bc198086caa8190df3462fb14ae3f98362a0be03d4874b0af7cb70795.mp3"
-    },
-    {
-     "fecha": "2026-10-16",
-     "titulo": "Imperfectos Pero Dispuestos",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/96ae32c33fac39f0725a5f0981fa1e009ad9df09764d7ce0dd9766ce7bb026c4/96ae32c33fac39f0725a5f0981fa1e009ad9df09764d7ce0dd9766ce7bb026c4.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/25fe3873a2800a807e68e09ac4a4943fac1b4d0ef95ec436857a23a8dd772b30/25fe3873a2800a807e68e09ac4a4943fac1b4d0ef95ec436857a23a8dd772b30.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/25fe3873a2800a807e68e09ac4a4943fac1b4d0ef95ec436857a23a8dd772b30/thumb/25fe3873a2800a807e68e09ac4a4943fac1b4d0ef95ec436857a23a8dd772b30.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/918f7faab39dbf15e0637b8081183edb511a7dc594ca47b82765ddd95cb03da5/918f7faab39dbf15e0637b8081183edb511a7dc594ca47b82765ddd95cb03da5.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/918f7faab39dbf15e0637b8081183edb511a7dc594ca47b82765ddd95cb03da5/thumb/918f7faab39dbf15e0637b8081183edb511a7dc594ca47b82765ddd95cb03da5.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/b37d2005ed98ddb1ce0e43e6b83591e03e97b442753ea260fd1cf35745dd23a8/b37d2005ed98ddb1ce0e43e6b83591e03e97b442753ea260fd1cf35745dd23a8.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/b37d2005ed98ddb1ce0e43e6b83591e03e97b442753ea260fd1cf35745dd23a8/thumb/b37d2005ed98ddb1ce0e43e6b83591e03e97b442753ea260fd1cf35745dd23a8.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/fbcdbb6dafe57f5f01a508724e84b387b8dab225ee20b9d3f566dfb54fb30085/fbcdbb6dafe57f5f01a508724e84b387b8dab225ee20b9d3f566dfb54fb30085.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/fbcdbb6dafe57f5f01a508724e84b387b8dab225ee20b9d3f566dfb54fb30085/thumb/fbcdbb6dafe57f5f01a508724e84b387b8dab225ee20b9d3f566dfb54fb30085.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/f55395abe89f43f39583ccfaa73e1805fe9cdc16d503ebc9e55889091feef354/f55395abe89f43f39583ccfaa73e1805fe9cdc16d503ebc9e55889091feef354.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/f55395abe89f43f39583ccfaa73e1805fe9cdc16d503ebc9e55889091feef354/thumb/f55395abe89f43f39583ccfaa73e1805fe9cdc16d503ebc9e55889091feef354.webp"
-    },
-    {
-     "autor": "Escuela Sabática Like",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/84604b88719cf308ec0525188d46e5c6bd19578ee31abac08d841c8e98bc5345/84604b88719cf308ec0525188d46e5c6bd19578ee31abac08d841c8e98bc5345.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/84604b88719cf308ec0525188d46e5c6bd19578ee31abac08d841c8e98bc5345/thumb/84604b88719cf308ec0525188d46e5c6bd19578ee31abac08d841c8e98bc5345.webp"
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "titulo": "Profetas del Nuevo Testamento",
-   "inicio": "2026-10-17",
-   "fin": "2026-10-23",
-   "clase": "2026-10-24",
-   "memorizar": "«Ahora bien, hay diversos dones, pero el Espíritu es el mismo. Hay diversos ministerios, pero el Señor es el mismo; y hay diversas actividades, pero Dios, que efectúa todas las cosas en todos, es el mismo» (1 Cor. 12:4-6).",
-   "lecturas": "Mateo 16:13-16; Efesios 2:20; Apocalipsis 22:6; Lucas 2:36-38; Hechos 21:9; Efesios 6:10-18",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=4",
-   "dias": [
-    {
-     "fecha": "2026-10-17",
-     "titulo": "Profetas del Nuevo Testamento",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/a5f0139f8cf89ca30fdd8d665790c6d4d3f71a8e6fb41e5183cc893948b90498/a5f0139f8cf89ca30fdd8d665790c6d4d3f71a8e6fb41e5183cc893948b90498.mp3"
-    },
-    {
-     "fecha": "2026-10-18",
-     "titulo": "Jesús Como Profeta",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/9da464163bfcc0eebe6d13c08c5d25817c95cfce3a5b652cb562bcda5782336d/9da464163bfcc0eebe6d13c08c5d25817c95cfce3a5b652cb562bcda5782336d.mp3"
-    },
-    {
-     "fecha": "2026-10-19",
-     "titulo": "Apóstoles y Profetas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/3f6b8f6fdedaa61c5bfee062e119993d6b404e12227607c37a0c4bde8be7523b/3f6b8f6fdedaa61c5bfee062e119993d6b404e12227607c37a0c4bde8be7523b.mp3"
-    },
-    {
-     "fecha": "2026-10-20",
-     "titulo": "Funciones de los Profetas del Nuevo Testamento",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/1147046d569a79405b04638123567990197a9363bcf30213abab9abbf87232ea/1147046d569a79405b04638123567990197a9363bcf30213abab9abbf87232ea.mp3"
-    },
-    {
-     "fecha": "2026-10-21",
-     "titulo": "Profetisas y Ayudantes Pastorales",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/feae2ad16e72ac6ec5c47feb8a9f2658950143725b90ef6a8952bd6b111455df/feae2ad16e72ac6ec5c47feb8a9f2658950143725b90ef6a8952bd6b111455df.mp3"
-    },
-    {
-     "fecha": "2026-10-22",
-     "titulo": "Falsos Profetas Mencionados en el Nuevo Testamento",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/c6b07f2390c4ed988c9df742a93c6f806eec1ddb57fc3890dbf19345958d8ac5/c6b07f2390c4ed988c9df742a93c6f806eec1ddb57fc3890dbf19345958d8ac5.mp3"
-    },
-    {
-     "fecha": "2026-10-23",
-     "titulo": "Manteniendo a Jesús y su Palabra en el Centro",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/09de50e3a031b7b3ecbfb5c3f612a6c33127d86a23ba74825a4451fd2d7883c1/09de50e3a031b7b3ecbfb5c3f612a6c33127d86a23ba74825a4451fd2d7883c1.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e29430fe3371c9d89b3affabbca641a30082963a36e79799a42b06deb45b0f69/e29430fe3371c9d89b3affabbca641a30082963a36e79799a42b06deb45b0f69.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e29430fe3371c9d89b3affabbca641a30082963a36e79799a42b06deb45b0f69/thumb/e29430fe3371c9d89b3affabbca641a30082963a36e79799a42b06deb45b0f69.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/88bea0b5c8fe5e53daab36dd841f54f6d1c53a2e54aee85df453a967289a9d63/88bea0b5c8fe5e53daab36dd841f54f6d1c53a2e54aee85df453a967289a9d63.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/88bea0b5c8fe5e53daab36dd841f54f6d1c53a2e54aee85df453a967289a9d63/thumb/88bea0b5c8fe5e53daab36dd841f54f6d1c53a2e54aee85df453a967289a9d63.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/8ab5fa88a3de9650185a4b64273ad4466b366c223d920333864776145cf8f52b/8ab5fa88a3de9650185a4b64273ad4466b366c223d920333864776145cf8f52b.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/8ab5fa88a3de9650185a4b64273ad4466b366c223d920333864776145cf8f52b/thumb/8ab5fa88a3de9650185a4b64273ad4466b366c223d920333864776145cf8f52b.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/c355c02dab6b39accae706990b3bdf5625b69d7cd113ade09cd7ba2c8d511866/c355c02dab6b39accae706990b3bdf5625b69d7cd113ade09cd7ba2c8d511866.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/c355c02dab6b39accae706990b3bdf5625b69d7cd113ade09cd7ba2c8d511866/thumb/c355c02dab6b39accae706990b3bdf5625b69d7cd113ade09cd7ba2c8d511866.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e7ab5d475026d2ae6cd4b194786f7abe589a1ee29c8f3ea5e8a60dcaa3ed4562/e7ab5d475026d2ae6cd4b194786f7abe589a1ee29c8f3ea5e8a60dcaa3ed4562.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e7ab5d475026d2ae6cd4b194786f7abe589a1ee29c8f3ea5e8a60dcaa3ed4562/thumb/e7ab5d475026d2ae6cd4b194786f7abe589a1ee29c8f3ea5e8a60dcaa3ed4562.webp"
-    },
-    {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/76156a20e5a7017a311b0466fd2962bbf6c4b3fc0950487476b4e3055ff5876c/76156a20e5a7017a311b0466fd2962bbf6c4b3fc0950487476b4e3055ff5876c.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/76156a20e5a7017a311b0466fd2962bbf6c4b3fc0950487476b4e3055ff5876c/thumb/76156a20e5a7017a311b0466fd2962bbf6c4b3fc0950487476b4e3055ff5876c.webp"
-    },
-    {
-     "autor": "Escuela Sabática Like",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/92ebd41f4a5ba9f2e5630d1ba8c9a9caa07107012187c58071258c77aba1f39c/92ebd41f4a5ba9f2e5630d1ba8c9a9caa07107012187c58071258c77aba1f39c.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/92ebd41f4a5ba9f2e5630d1ba8c9a9caa07107012187c58071258c77aba1f39c/thumb/92ebd41f4a5ba9f2e5630d1ba8c9a9caa07107012187c58071258c77aba1f39c.webp"
-    }
-   ]
-  },
-  {
-   "n": 5,
-   "titulo": "Revelación e inspiración",
-   "inicio": "2026-10-24",
-   "fin": "2026-10-30",
-   "clase": "2026-10-31",
-   "memorizar": "«La revelación de Jesucristo, que Dios le dio para manifestar a sus siervos lo que debe suceder pronto; y la declaró mediante su ángel a su siervo Juan. Y Juan testifica de todo lo que vio, de la palabra de Dios y del testimonio de Jesucristo» (Apoc. 1:1-2).",
-   "lecturas": "Hebreos 1:1-2; 2 Timoteo 3:15-17; 2 Pedro 1:18-21; Éxodo 17:14; Apocalipsis 1:19; Ezequiel 4:1-8",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=5",
-   "dias": [
-    {
-     "fecha": "2026-10-24",
-     "titulo": "Revelación e Inspiración",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/dcd069984f29cc2d67bf15a4958c3c7a2d142112d874a99d1b25394f09ef1e3d/dcd069984f29cc2d67bf15a4958c3c7a2d142112d874a99d1b25394f09ef1e3d.mp3"
-    },
-    {
-     "fecha": "2026-10-25",
-     "titulo": "Revelación General y Especial",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/3a467c678ac9226be624d700495461b3502244c133971b73aa5247882ea8c1d0/3a467c678ac9226be624d700495461b3502244c133971b73aa5247882ea8c1d0.mp3"
-    },
-    {
-     "fecha": "2026-10-26",
-     "titulo": "El Proceso de la Inspiración",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/d1adb4ea1dc3e55731c35a780fb0c0a470bb2477a2f2e60c79d4a36504734767/d1adb4ea1dc3e55731c35a780fb0c0a470bb2477a2f2e60c79d4a36504734767.mp3"
-    },
-    {
-     "fecha": "2026-10-27",
-     "titulo": "Mensajes Orales",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/c1bc2bb2fbcc0e6e83aff4fea3e3adfebe6814b743c0eefc61a0bc37da2e0afb/c1bc2bb2fbcc0e6e83aff4fea3e3adfebe6814b743c0eefc61a0bc37da2e0afb.mp3"
-    },
-    {
-     "fecha": "2026-10-28",
-     "titulo": "Mensajes Escritos",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/f0ac837a3805bd6e15a5e540b0e7b7d4e36d774051b58ab75bb08548d9f8afdb/f0ac837a3805bd6e15a5e540b0e7b7d4e36d774051b58ab75bb08548d9f8afdb.mp3"
-    },
-    {
-     "fecha": "2026-10-29",
-     "titulo": "Representaciones, Símbolos y Parábolas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/0ad20ef14e4e9e34365f0a41fb7d3cdde7067b645188cdb0557e580af42f1b21/0ad20ef14e4e9e34365f0a41fb7d3cdde7067b645188cdb0557e580af42f1b21.mp3"
-    },
-    {
-     "fecha": "2026-10-30",
-     "titulo": "Elena de White, la Revelación y la Inspiración",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/6959673bb54d8d5460e47cffd6f46f2a20a2fb17ed3a37634f66b9b81114f3a4/6959673bb54d8d5460e47cffd6f46f2a20a2fb17ed3a37634f66b9b81114f3a4.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/9942284d4bb90bfe6f1e73637cc7ad9c3a8e39278de5225b211ce11249390e19/9942284d4bb90bfe6f1e73637cc7ad9c3a8e39278de5225b211ce11249390e19.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/9942284d4bb90bfe6f1e73637cc7ad9c3a8e39278de5225b211ce11249390e19/thumb/9942284d4bb90bfe6f1e73637cc7ad9c3a8e39278de5225b211ce11249390e19.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/d7ebed17e45f645dff782879f304f82eb8c93c969961438fe425d874290f8be4/d7ebed17e45f645dff782879f304f82eb8c93c969961438fe425d874290f8be4.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/d7ebed17e45f645dff782879f304f82eb8c93c969961438fe425d874290f8be4/thumb/d7ebed17e45f645dff782879f304f82eb8c93c969961438fe425d874290f8be4.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e6f772bc0e2c2ca462435bdfd1095c3e3619adf14582b677a052b7dcde0b1e44/e6f772bc0e2c2ca462435bdfd1095c3e3619adf14582b677a052b7dcde0b1e44.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e6f772bc0e2c2ca462435bdfd1095c3e3619adf14582b677a052b7dcde0b1e44/thumb/e6f772bc0e2c2ca462435bdfd1095c3e3619adf14582b677a052b7dcde0b1e44.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e4a0292ac07bbe099c1890875461856f6e9af1922b6422afc8194c3d776face5/e4a0292ac07bbe099c1890875461856f6e9af1922b6422afc8194c3d776face5.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e4a0292ac07bbe099c1890875461856f6e9af1922b6422afc8194c3d776face5/thumb/e4a0292ac07bbe099c1890875461856f6e9af1922b6422afc8194c3d776face5.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/c6bd16ef6f753487f8d631401f2ef3ba0698cff639665e8a271ab9ba4442e7d0/c6bd16ef6f753487f8d631401f2ef3ba0698cff639665e8a271ab9ba4442e7d0.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/c6bd16ef6f753487f8d631401f2ef3ba0698cff639665e8a271ab9ba4442e7d0/thumb/c6bd16ef6f753487f8d631401f2ef3ba0698cff639665e8a271ab9ba4442e7d0.webp"
-    },
-    {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/1f8a5448ab6748a4b0205fc1c7202c93b687bd7ccdb85b97b8316099bd11612e/1f8a5448ab6748a4b0205fc1c7202c93b687bd7ccdb85b97b8316099bd11612e.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/1f8a5448ab6748a4b0205fc1c7202c93b687bd7ccdb85b97b8316099bd11612e/thumb/1f8a5448ab6748a4b0205fc1c7202c93b687bd7ccdb85b97b8316099bd11612e.webp"
-    }
-   ]
-  },
-  {
-   "n": 6,
-   "titulo": "Los escritos proféticos",
-   "inicio": "2026-10-31",
-   "fin": "2026-11-06",
-   "clase": "2026-11-07",
-   "memorizar": "«Todo lo que antes fue escrito, para nuestra enseñanza fue escrito, para que por la paciencia y el consuelo de las Escrituras tengamos esperanza» (Rom. 15:4).",
-   "lecturas": "Éxodo 17:14; Isaías 13:1; Jeremías 36:17-18; Romanos 16:22; Lucas 1:1-4; Judas 1:14-15; 2 Corintios 4:7",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=6",
-   "dias": [
-    {
-     "fecha": "2026-10-31",
-     "titulo": "Los Escritos Proféticos",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/1f440dfe238c3f2656439b63faa0ac84d0c69307b687fb48fa232f8e4e076027/1f440dfe238c3f2656439b63faa0ac84d0c69307b687fb48fa232f8e4e076027.mp3"
-    },
-    {
-     "fecha": "2026-11-01",
-     "titulo": "El Llamado a Escribir",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/b5e46cfbeb470c0575efe3c4a7693ad3e8afeea57ebf97719bd2303c6875fed7/b5e46cfbeb470c0575efe3c4a7693ad3e8afeea57ebf97719bd2303c6875fed7.mp3"
-    },
-    {
-     "fecha": "2026-11-02",
-     "titulo": "Géneros y Estilos Literarios",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/9e591a1c1b9d5973907d5ab94601e6667135b12be7b43a0aa9f0e680092c00ad/9e591a1c1b9d5973907d5ab94601e6667135b12be7b43a0aa9f0e680092c00ad.mp3"
-    },
-    {
-     "fecha": "2026-11-03",
-     "titulo": "Asistentes Literarios",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/ec117b5c28ef3a4d79763936d6dbf9446f69f2656374b2214483ce2c7b1dedb7/ec117b5c28ef3a4d79763936d6dbf9446f69f2656374b2214483ce2c7b1dedb7.mp3"
-    },
-    {
-     "fecha": "2026-11-04",
-     "titulo": "Fuentes Literarias",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/9d699e08438179870bf0f5974ed74d7018fb4a53f9a4f139e52a351d4f0b73e6/9d699e08438179870bf0f5974ed74d7018fb4a53f9a4f139e52a351d4f0b73e6.mp3"
-    },
-    {
-     "fecha": "2026-11-05",
-     "titulo": "El Mensaje Divino y las Imperfecciones Humanas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/c0bf381fc8725914a9b033c793e1b62721cf09dc06599b6b11fb0663db0851fe/c0bf381fc8725914a9b033c793e1b62721cf09dc06599b6b11fb0663db0851fe.mp3"
-    },
-    {
-     "fecha": "2026-11-06",
-     "titulo": "Los Escritos de Elena de White",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/59da0c3a6a2faf1d5cc620f31182524349f31c6bcf2b29b712029353f69f8627/59da0c3a6a2faf1d5cc620f31182524349f31c6bcf2b29b712029353f69f8627.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/c3f1674b04b3b59156507a73683688b3e8fa2a75dc4b26e3ef91bcc576a1c50f/c3f1674b04b3b59156507a73683688b3e8fa2a75dc4b26e3ef91bcc576a1c50f.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/c3f1674b04b3b59156507a73683688b3e8fa2a75dc4b26e3ef91bcc576a1c50f/thumb/c3f1674b04b3b59156507a73683688b3e8fa2a75dc4b26e3ef91bcc576a1c50f.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/98a2f01ec6cafe615d4a90868affc0c9df82c77c6c6f5fcbb203c925d7839102/98a2f01ec6cafe615d4a90868affc0c9df82c77c6c6f5fcbb203c925d7839102.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/98a2f01ec6cafe615d4a90868affc0c9df82c77c6c6f5fcbb203c925d7839102/thumb/98a2f01ec6cafe615d4a90868affc0c9df82c77c6c6f5fcbb203c925d7839102.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/5d16d3138653578f0c1bf5c3a621680708126e9135b0229721ebbe94e1bf39f1/5d16d3138653578f0c1bf5c3a621680708126e9135b0229721ebbe94e1bf39f1.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/5d16d3138653578f0c1bf5c3a621680708126e9135b0229721ebbe94e1bf39f1/thumb/5d16d3138653578f0c1bf5c3a621680708126e9135b0229721ebbe94e1bf39f1.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/ad1ea480ad574989c296e16c51909d344aae48812beefe6bf6394a697a0070fa/ad1ea480ad574989c296e16c51909d344aae48812beefe6bf6394a697a0070fa.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/ad1ea480ad574989c296e16c51909d344aae48812beefe6bf6394a697a0070fa/thumb/ad1ea480ad574989c296e16c51909d344aae48812beefe6bf6394a697a0070fa.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/b6a9ba4ad8da33b5c3bee32420c443e3c71dc34e8e85d7a34157efce07b08c1a/b6a9ba4ad8da33b5c3bee32420c443e3c71dc34e8e85d7a34157efce07b08c1a.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/b6a9ba4ad8da33b5c3bee32420c443e3c71dc34e8e85d7a34157efce07b08c1a/thumb/b6a9ba4ad8da33b5c3bee32420c443e3c71dc34e8e85d7a34157efce07b08c1a.webp"
-    },
-    {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/287373ec93a50513c4941431c892d6704b35184cbca84b467464c9f0352670d9/287373ec93a50513c4941431c892d6704b35184cbca84b467464c9f0352670d9.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/287373ec93a50513c4941431c892d6704b35184cbca84b467464c9f0352670d9/thumb/287373ec93a50513c4941431c892d6704b35184cbca84b467464c9f0352670d9.webp"
-    }
-   ]
-  },
-  {
-   "n": 7,
-   "titulo": "¡Escuchen esto!",
-   "inicio": "2026-11-07",
-   "fin": "2026-11-13",
-   "clase": "2026-11-14",
-   "memorizar": "«Estas cosas les sucedieron por ejemplo, y fueron escritas para advertirnos a nosotros, a los que han llegado al fin del tiempo» (1 Cor. 10:11).",
-   "lecturas": "Números 13:26-30; Jeremías 36:20-26; 2 Crónicas 36:15-16; Mateo 23:30-35; 1 Corintios 10:6-12",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=7",
-   "dias": [
-    {
-     "fecha": "2026-11-07",
-     "titulo": "¡escuchen Esto!",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/520c03cbc161bf8d8b6ef72f467f31ac04f7ff9aa4199db17472a07bfb7b4b85/520c03cbc161bf8d8b6ef72f467f31ac04f7ff9aa4199db17472a07bfb7b4b85.mp3"
-    },
-    {
-     "fecha": "2026-11-08",
-     "titulo": "Enojo Contra el Mensajero de Dios",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/2a7c779bd4cac86e93a3a87480c574e05bae20d9a6e045ab522d1c7b09757719/2a7c779bd4cac86e93a3a87480c574e05bae20d9a6e045ab522d1c7b09757719.mp3"
-    },
-    {
-     "fecha": "2026-11-09",
-     "titulo": "Destruyendo el Mensaje: Parte 1",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/f693108e6fd332e0f234c3ed4047da418a1d6947f73a387fa2e7c6c323a73adf/f693108e6fd332e0f234c3ed4047da418a1d6947f73a387fa2e7c6c323a73adf.mp3"
-    },
-    {
-     "fecha": "2026-11-10",
-     "titulo": "Destruyendo el Mensaje: Parte 2",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/6e5e7fadc840a7a2ca72a89b063a79d5ebd7255ac57c8bf224f367e050f569a6/6e5e7fadc840a7a2ca72a89b063a79d5ebd7255ac57c8bf224f367e050f569a6.mp3"
-    },
-    {
-     "fecha": "2026-11-11",
-     "titulo": "Hipocresía",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/320b5741c4a9c92ec16b4b4419105e3700f0ad5aa3fe0bdc6dc59da639c16f17/320b5741c4a9c92ec16b4b4419105e3700f0ad5aa3fe0bdc6dc59da639c16f17.mp3"
-    },
-    {
-     "fecha": "2026-11-12",
-     "titulo": "Para Nuestra Advertencia",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/4779b1034458a67dbdcb9db36995bdeb510878ec4cba4daa1659c78a24f7cdf3/4779b1034458a67dbdcb9db36995bdeb510878ec4cba4daa1659c78a24f7cdf3.mp3"
-    },
-    {
-     "fecha": "2026-11-13",
-     "titulo": "La Recepción y la Comunicación de los Mensajes de Elena de White",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/196e9e9584c5e54ced13657356d591d2f4482631dbce9db20f861d629d2614af/196e9e9584c5e54ced13657356d591d2f4482631dbce9db20f861d629d2614af.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/c3a7a2ef3f6cf1fde11fe62b09c75c3ea5df684aa9914359027e68a5dff5fe8d/c3a7a2ef3f6cf1fde11fe62b09c75c3ea5df684aa9914359027e68a5dff5fe8d.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/c3a7a2ef3f6cf1fde11fe62b09c75c3ea5df684aa9914359027e68a5dff5fe8d/thumb/c3a7a2ef3f6cf1fde11fe62b09c75c3ea5df684aa9914359027e68a5dff5fe8d.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/661207d91a7325011de41321ed7372d4f98dbc7602e5843657c0b52ee05730ab/661207d91a7325011de41321ed7372d4f98dbc7602e5843657c0b52ee05730ab.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/661207d91a7325011de41321ed7372d4f98dbc7602e5843657c0b52ee05730ab/thumb/661207d91a7325011de41321ed7372d4f98dbc7602e5843657c0b52ee05730ab.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/89292debeac18f6baed1837c08749f817c5430cce8bd7cccee76e67f62425a07/89292debeac18f6baed1837c08749f817c5430cce8bd7cccee76e67f62425a07.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/89292debeac18f6baed1837c08749f817c5430cce8bd7cccee76e67f62425a07/thumb/89292debeac18f6baed1837c08749f817c5430cce8bd7cccee76e67f62425a07.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/74a3b6c2168745cd0bbdb893bd738e46ab9b6567b6c3e5ff7c109c3409433a4b/74a3b6c2168745cd0bbdb893bd738e46ab9b6567b6c3e5ff7c109c3409433a4b.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/74a3b6c2168745cd0bbdb893bd738e46ab9b6567b6c3e5ff7c109c3409433a4b/thumb/74a3b6c2168745cd0bbdb893bd738e46ab9b6567b6c3e5ff7c109c3409433a4b.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/12661c7d54239614f3263053546d0ea51c36b9214e1fd53d2e917f0a47da11b8/12661c7d54239614f3263053546d0ea51c36b9214e1fd53d2e917f0a47da11b8.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/12661c7d54239614f3263053546d0ea51c36b9214e1fd53d2e917f0a47da11b8/thumb/12661c7d54239614f3263053546d0ea51c36b9214e1fd53d2e917f0a47da11b8.webp"
-    },
-    {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/192a14265cdd01024f693b58477961bbda6f87012eb2977ca59bd166c3bbc140/192a14265cdd01024f693b58477961bbda6f87012eb2977ca59bd166c3bbc140.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/192a14265cdd01024f693b58477961bbda6f87012eb2977ca59bd166c3bbc140/thumb/192a14265cdd01024f693b58477961bbda6f87012eb2977ca59bd166c3bbc140.webp"
-    }
-   ]
-  },
-  {
-   "n": 8,
-   "titulo": "Interpretación de los escritos proféticos",
-   "inicio": "2026-11-14",
-   "fin": "2026-11-20",
-   "clase": "2026-11-21",
-   "memorizar": "«Y empezando desde Moisés y todos los profetas, les explicó lo que toda la Escritura decía de él» (Luc. 24:27).",
-   "lecturas": "Mateo 5:17-48; 1 Corintios 16:20; Mateo 4:1-11; Lucas 10:25-28; 24:25-27, 44-49",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=8",
-   "dias": [
-    {
-     "fecha": "2026-11-14",
-     "titulo": "Interpretación de los Escritos Proféticos",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/181f6fb0a1b706aed3028ffed85f33e6fb42018ff6f676096c6407b06b984f59/181f6fb0a1b706aed3028ffed85f33e6fb42018ff6f676096c6407b06b984f59.mp3"
-    },
-    {
-     "fecha": "2026-11-15",
-     "titulo": "La Biblia Como su Propia Intérprete",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/892d236f43bc05714e4d05401197e7e5eb581710021046ec346aad40b222e428/892d236f43bc05714e4d05401197e7e5eb581710021046ec346aad40b222e428.mp3"
-    },
-    {
-     "fecha": "2026-11-16",
-     "titulo": "El Contexto Histórico-cultural",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/7c6440eab90f77f94f6cb601e86d79a766f8f93113cc269221e44201d692f022/7c6440eab90f77f94f6cb601e86d79a766f8f93113cc269221e44201d692f022.mp3"
-    },
-    {
-     "fecha": "2026-11-17",
-     "titulo": "El Contexto Literario",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/472ba68acc5bec97b01fe649257919a781527048a7d85b1f9dc9be8e088f4e08/472ba68acc5bec97b01fe649257919a781527048a7d85b1f9dc9be8e088f4e08.mp3"
-    },
-    {
-     "fecha": "2026-11-18",
-     "titulo": "El Significado del Texto",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/1b530ae62fe4b47ff8e1c5b9406f3cd86fbe680c54ba4c9bb5efae1f820d7e61/1b530ae62fe4b47ff8e1c5b9406f3cd86fbe680c54ba4c9bb5efae1f820d7e61.mp3"
-    },
-    {
-     "fecha": "2026-11-19",
-     "titulo": "La Presentación de las Escrituras",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/85df7b5d951501f1fa5f8e1bfdfe3b6b3a0a82d2ed0ae385ead1e7cf49825a90/85df7b5d951501f1fa5f8e1bfdfe3b6b3a0a82d2ed0ae385ead1e7cf49825a90.mp3"
-    },
-    {
-     "fecha": "2026-11-20",
-     "titulo": "Cómo Leer los Escritos de Elena de White",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/d63d8d13ca539f3816e6433a146ef678212877f52a443cbc0bb20ab0296273f4/d63d8d13ca539f3816e6433a146ef678212877f52a443cbc0bb20ab0296273f4.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/ef4c94c4499d25b385c7fe175d70eb0984bb16295305a4a4abbc799eafda14f0/ef4c94c4499d25b385c7fe175d70eb0984bb16295305a4a4abbc799eafda14f0.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/ef4c94c4499d25b385c7fe175d70eb0984bb16295305a4a4abbc799eafda14f0/thumb/ef4c94c4499d25b385c7fe175d70eb0984bb16295305a4a4abbc799eafda14f0.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/c3c1cbbf61260d14b77e280833059ebb626979f35557f8bdd772ade07bb576ec/c3c1cbbf61260d14b77e280833059ebb626979f35557f8bdd772ade07bb576ec.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/c3c1cbbf61260d14b77e280833059ebb626979f35557f8bdd772ade07bb576ec/thumb/c3c1cbbf61260d14b77e280833059ebb626979f35557f8bdd772ade07bb576ec.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e61aca7e8d00c163fbe780ae42b6b013435a167e456fbcac63dd2e4829072478/e61aca7e8d00c163fbe780ae42b6b013435a167e456fbcac63dd2e4829072478.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e61aca7e8d00c163fbe780ae42b6b013435a167e456fbcac63dd2e4829072478/thumb/e61aca7e8d00c163fbe780ae42b6b013435a167e456fbcac63dd2e4829072478.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/4c11eb2f6f5fc88ee4f44beaf71d7a540ae3eb440a95027872010b17eb2f6312/4c11eb2f6f5fc88ee4f44beaf71d7a540ae3eb440a95027872010b17eb2f6312.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/4c11eb2f6f5fc88ee4f44beaf71d7a540ae3eb440a95027872010b17eb2f6312/thumb/4c11eb2f6f5fc88ee4f44beaf71d7a540ae3eb440a95027872010b17eb2f6312.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/6a89ec9303fbc0d9f9edee00241f9076232dcb1daba410a567f56ec0fb3e9311/6a89ec9303fbc0d9f9edee00241f9076232dcb1daba410a567f56ec0fb3e9311.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/6a89ec9303fbc0d9f9edee00241f9076232dcb1daba410a567f56ec0fb3e9311/thumb/6a89ec9303fbc0d9f9edee00241f9076232dcb1daba410a567f56ec0fb3e9311.webp"
-    },
-    {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/804d9fb06a7c3d61bcf05488e6e00a6e06615dd42ebc9bb744b6ea1507e9874a/804d9fb06a7c3d61bcf05488e6e00a6e06615dd42ebc9bb744b6ea1507e9874a.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/804d9fb06a7c3d61bcf05488e6e00a6e06615dd42ebc9bb744b6ea1507e9874a/thumb/804d9fb06a7c3d61bcf05488e6e00a6e06615dd42ebc9bb744b6ea1507e9874a.webp"
-    }
-   ]
-  },
-  {
-   "n": 9,
-   "titulo": "Poniendo a prueba a los profetas",
-   "inicio": "2026-11-21",
-   "fin": "2026-11-27",
-   "clase": "2026-11-28",
-   "memorizar": "«Amados, no crean a todo espíritu, sino prueben los espíritus si son de Dios; porque muchos falsos profetas han salido al mundo» (1 Juan 4:1).",
-   "lecturas": "Daniel 10:7-19; Deuteronomio 13:1-5; Isaías 8:20; Juan 11:25; Hechos 15:36-39; Jeremías 28:9, 15-17",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=9",
-   "dias": [
-    {
-     "fecha": "2026-11-21",
-     "titulo": "Poniendo a Prueba a los Profetas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/c4da1f4c30f9c8d37ebc81bf216b5614e6c2d3d3d742883c2f9e71de95486ed0/c4da1f4c30f9c8d37ebc81bf216b5614e6c2d3d3d742883c2f9e71de95486ed0.mp3"
-    },
-    {
-     "fecha": "2026-11-22",
-     "titulo": "El Papel de lo Sobrenatural",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/93ed423bd7176e3a2d08ab6b4018e7fc629ef57860429dcf79e9e63c674e373c/93ed423bd7176e3a2d08ab6b4018e7fc629ef57860429dcf79e9e63c674e373c.mp3"
-    },
-    {
-     "fecha": "2026-11-23",
-     "titulo": "En Armonía con la Biblia",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/8d53a38729ca010083f873430ffe681eb9df70c80511457c9420aa9bbb1af2f1/8d53a38729ca010083f873430ffe681eb9df70c80511457c9420aa9bbb1af2f1.mp3"
-    },
-    {
-     "fecha": "2026-11-24",
-     "titulo": "La Encarnación de Cristo",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/c911e5bcb51cfacd520f38ba9fd2e74912fb8df21c9cd9686574307034e8b3a5/c911e5bcb51cfacd520f38ba9fd2e74912fb8df21c9cd9686574307034e8b3a5.mp3"
-    },
-    {
-     "fecha": "2026-11-25",
-     "titulo": "Frutos Positivos",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/3b38928f3ba992fce5a4e8108b9943e8aa284149aae131b1c73f8192cf52d208/3b38928f3ba992fce5a4e8108b9943e8aa284149aae131b1c73f8192cf52d208.mp3"
-    },
-    {
-     "fecha": "2026-11-26",
-     "titulo": "Profecías Cumplidas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/e6a6616c69a49f6bee41844d8f05b9611f902e5ae09afac7252614aa011fd060/e6a6616c69a49f6bee41844d8f05b9611f902e5ae09afac7252614aa011fd060.mp3"
-    },
-    {
-     "fecha": "2026-11-27",
-     "titulo": "«Gusten y Vean»",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/3541cae4895f6129232cc521af4a1342718717cc61817a72af26ccaa0ded79d2/3541cae4895f6129232cc521af4a1342718717cc61817a72af26ccaa0ded79d2.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/7ae2906fe1de615bc410ba3bae49e220b0f82beb7b8617f989ddd9fa43a86607/7ae2906fe1de615bc410ba3bae49e220b0f82beb7b8617f989ddd9fa43a86607.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/7ae2906fe1de615bc410ba3bae49e220b0f82beb7b8617f989ddd9fa43a86607/thumb/7ae2906fe1de615bc410ba3bae49e220b0f82beb7b8617f989ddd9fa43a86607.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/00fbf228188fe1078bea36da9ed7cfa7680861ade0f8c95566bb840f03209e15/00fbf228188fe1078bea36da9ed7cfa7680861ade0f8c95566bb840f03209e15.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/00fbf228188fe1078bea36da9ed7cfa7680861ade0f8c95566bb840f03209e15/thumb/00fbf228188fe1078bea36da9ed7cfa7680861ade0f8c95566bb840f03209e15.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e941c5339f67159ba99ef58cdcb451856a28fdb00b7309590ed6e552524d1485/e941c5339f67159ba99ef58cdcb451856a28fdb00b7309590ed6e552524d1485.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e941c5339f67159ba99ef58cdcb451856a28fdb00b7309590ed6e552524d1485/thumb/e941c5339f67159ba99ef58cdcb451856a28fdb00b7309590ed6e552524d1485.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/df4cd6455df0a2d4a4ce556c2d02c29b7457ccf4869e0763c69c9680cff65671/df4cd6455df0a2d4a4ce556c2d02c29b7457ccf4869e0763c69c9680cff65671.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/df4cd6455df0a2d4a4ce556c2d02c29b7457ccf4869e0763c69c9680cff65671/thumb/df4cd6455df0a2d4a4ce556c2d02c29b7457ccf4869e0763c69c9680cff65671.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/d9e6b96de7ee0488baf2978b6b2f582e36b4a68e7c7f00df6aeca1602e4bb5c8/d9e6b96de7ee0488baf2978b6b2f582e36b4a68e7c7f00df6aeca1602e4bb5c8.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/d9e6b96de7ee0488baf2978b6b2f582e36b4a68e7c7f00df6aeca1602e4bb5c8/thumb/d9e6b96de7ee0488baf2978b6b2f582e36b4a68e7c7f00df6aeca1602e4bb5c8.webp"
-    },
-    {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/0669c96ae51cb2d14d508b5c2516048ece5ac686d1affa2422f5c6f5786c3885/0669c96ae51cb2d14d508b5c2516048ece5ac686d1affa2422f5c6f5786c3885.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/0669c96ae51cb2d14d508b5c2516048ece5ac686d1affa2422f5c6f5786c3885/thumb/0669c96ae51cb2d14d508b5c2516048ece5ac686d1affa2422f5c6f5786c3885.webp"
-    }
-   ]
-  },
-  {
-   "n": 10,
-   "titulo": "Autoridad y relevancia proféticas",
-   "inicio": "2026-11-28",
-   "fin": "2026-12-04",
-   "clase": "2026-12-05",
-   "memorizar": "«Porque la palabra de Dios es viva y eficaz, más cortante que cualquier espada de dos filos. Penetra hasta partir el alma y el espíritu, las coyunturas y los tuétanos, y discierne los pensamientos y las intenciones del corazón» (Heb. 4:12).",
-   "lecturas": "Éxodo 4:10-16; Lucas 8:22-25; Juan 3:1-10; Hechos 16:25-34; 1 Corintios 5:1-5; Lucas 7:28",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=10",
-   "dias": [
-    {
-     "fecha": "2026-11-28",
-     "titulo": "Autoridad y Relevancia Proféticas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/f8dd767b72fd8605eb27046edef322bff0173d8e66a4b14d45cc935cc0ca1389/f8dd767b72fd8605eb27046edef322bff0173d8e66a4b14d45cc935cc0ca1389.mp3"
-    },
-    {
-     "fecha": "2026-11-29",
-     "titulo": "Representantes de la Autoridad Divina",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/7d408cdf2335d890887c3002deaa0e3c30c1aaf6b309ada08df34ecc87870206/7d408cdf2335d890887c3002deaa0e3c30c1aaf6b309ada08df34ecc87870206.mp3"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "La Autoridad de Jesús",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/d8e57b84c35f38ff3586598aebf8b62426f19f55876b56c064ee0ac9ef400afe/d8e57b84c35f38ff3586598aebf8b62426f19f55876b56c064ee0ac9ef400afe.mp3"
-    },
-    {
-     "fecha": "2026-12-01",
-     "titulo": "La Autoridad Bíblica",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/60e8f11f47f817c030ac05ca6bb776cff6f98df37c1543cadf4834c93df5ddf0/60e8f11f47f817c030ac05ca6bb776cff6f98df37c1543cadf4834c93df5ddf0.mp3"
-    },
-    {
-     "fecha": "2026-12-02",
-     "titulo": "Autoridad Organizativa",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/820c17604015004218a216134e7a4b29c3adebfaf60d8e7a1b538614838c6dfd/820c17604015004218a216134e7a4b29c3adebfaf60d8e7a1b538614838c6dfd.mp3"
-    },
-    {
-     "fecha": "2026-12-03",
-     "titulo": "Profetas Canónicos y No Canónicos",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/e4d7f1a11604d91e5287e9d96deea3038ac04a78538371bdfc081ceeb0c07af3/e4d7f1a11604d91e5287e9d96deea3038ac04a78538371bdfc081ceeb0c07af3.mp3"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "Hablando con Autoridad",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/6420ca440061395225751b2835e55c40b7650e0fc1f83d71f578f71a35d315b5/6420ca440061395225751b2835e55c40b7650e0fc1f83d71f578f71a35d315b5.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/60a737161bb9fa2551c3299cab270924ff923e236a58df2e2c6ed5fe93a081f7/60a737161bb9fa2551c3299cab270924ff923e236a58df2e2c6ed5fe93a081f7.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/60a737161bb9fa2551c3299cab270924ff923e236a58df2e2c6ed5fe93a081f7/thumb/60a737161bb9fa2551c3299cab270924ff923e236a58df2e2c6ed5fe93a081f7.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/8e7f9131c7432044237deb4969958b7d2860e1d0dbb93c6c8964788a8ec728a5/8e7f9131c7432044237deb4969958b7d2860e1d0dbb93c6c8964788a8ec728a5.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/8e7f9131c7432044237deb4969958b7d2860e1d0dbb93c6c8964788a8ec728a5/thumb/8e7f9131c7432044237deb4969958b7d2860e1d0dbb93c6c8964788a8ec728a5.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/40608c5eb4c874fcf3ec5163ed8578b5ab03e094ad8e20113028b792cc12010a/40608c5eb4c874fcf3ec5163ed8578b5ab03e094ad8e20113028b792cc12010a.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/40608c5eb4c874fcf3ec5163ed8578b5ab03e094ad8e20113028b792cc12010a/thumb/40608c5eb4c874fcf3ec5163ed8578b5ab03e094ad8e20113028b792cc12010a.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6/thumb/47a82e02becd47c7a720b4630b1a45a92acbc059a0c195b13cbd2b8056e043c6.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e74330a1c5ac5d9ae08155b71a91709eecbb012b3fc052d5d7170cc3ec6a8136/e74330a1c5ac5d9ae08155b71a91709eecbb012b3fc052d5d7170cc3ec6a8136.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e74330a1c5ac5d9ae08155b71a91709eecbb012b3fc052d5d7170cc3ec6a8136/thumb/e74330a1c5ac5d9ae08155b71a91709eecbb012b3fc052d5d7170cc3ec6a8136.webp"
-    },
-    {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e78128fbf58209ac6438b478909866c0c17ac068aa449adf34dc4df13aa0b477/e78128fbf58209ac6438b478909866c0c17ac068aa449adf34dc4df13aa0b477.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e78128fbf58209ac6438b478909866c0c17ac068aa449adf34dc4df13aa0b477/thumb/e78128fbf58209ac6438b478909866c0c17ac068aa449adf34dc4df13aa0b477.webp"
-    }
-   ]
-  },
-  {
-   "n": 11,
-   "titulo": "Manifestación profética en momentos cruciales",
-   "inicio": "2026-12-05",
-   "fin": "2026-12-11",
-   "clase": "2026-12-12",
-   "memorizar": "«Nada hace Dios, el Señor, sin revelar su secreto a sus siervos los profetas» (Amós 3:7).",
-   "lecturas": "2 Pedro 2:5; Jueces 4:4-16; 1 Reyes 18:21, 38-39; Isaías 59:1-4; Nehemías 9:30; Apocalipsis 1:1-3",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=11",
-   "dias": [
-    {
-     "fecha": "2026-12-05",
-     "titulo": "Manifestación Profética en Momentos Cruciales",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/6fb5a747867d99b88d1ad43448fc6b48aabc5b89c8d99c426fcde9942770eecd/6fb5a747867d99b88d1ad43448fc6b48aabc5b89c8d99c426fcde9942770eecd.mp3"
-    },
-    {
-     "fecha": "2026-12-06",
-     "titulo": "Advertencia de Desastre",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/319b212a24b22002043867fde0a18e7cd41db4ef1e9548e7fa9b08d2ff9ef94a/319b212a24b22002043867fde0a18e7cd41db4ef1e9548e7fa9b08d2ff9ef94a.mp3"
-    },
-    {
-     "fecha": "2026-12-07",
-     "titulo": "Una Madre en Israel",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/9bc6e3d1d11851692fb3bf954b05094de240000d3ad810a517b27806d52918d5/9bc6e3d1d11851692fb3bf954b05094de240000d3ad810a517b27806d52918d5.mp3"
-    },
-    {
-     "fecha": "2026-12-08",
-     "titulo": "Un Llamado al Arrepentimiento",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/6c210af2c15faf6847cc465bb5fc801811f78a9966d75ff6546032f9dd8a729d/6c210af2c15faf6847cc465bb5fc801811f78a9966d75ff6546032f9dd8a729d.mp3"
-    },
-    {
-     "fecha": "2026-12-09",
-     "titulo": "Esperanza en el Exilio",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/fd08f8ea08850a23b3025b28f6365cea7e0b6eb7f5d687875bbc4dca371a9a32/fd08f8ea08850a23b3025b28f6365cea7e0b6eb7f5d687875bbc4dca371a9a32.mp3"
-    },
-    {
-     "fecha": "2026-12-10",
-     "titulo": "Un Profeta para el Tiempo de Espera",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/22b1e76407db52b62910df1dde91ff6ff04a336280f620d650bee8e9ce463a7c/22b1e76407db52b62910df1dde91ff6ff04a336280f620d650bee8e9ce463a7c.mp3"
-    },
-    {
-     "fecha": "2026-12-11",
-     "titulo": "La Voz Profética",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/8d3e6475e5ba70877a526c6b528fb0b7fa7f1074145a91a25421e1f4bae65079/8d3e6475e5ba70877a526c6b528fb0b7fa7f1074145a91a25421e1f4bae65079.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/c9ba3742a26933138ec57be510a0df01f9c321d6ffa9ad0f2c828fd3ce4aedd9/c9ba3742a26933138ec57be510a0df01f9c321d6ffa9ad0f2c828fd3ce4aedd9.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/c9ba3742a26933138ec57be510a0df01f9c321d6ffa9ad0f2c828fd3ce4aedd9/thumb/c9ba3742a26933138ec57be510a0df01f9c321d6ffa9ad0f2c828fd3ce4aedd9.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/4524aafbb5dd1af849deab9221522fab3d15b86be7883ec4a4aa0702a2b6c2d1/4524aafbb5dd1af849deab9221522fab3d15b86be7883ec4a4aa0702a2b6c2d1.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/4524aafbb5dd1af849deab9221522fab3d15b86be7883ec4a4aa0702a2b6c2d1/thumb/4524aafbb5dd1af849deab9221522fab3d15b86be7883ec4a4aa0702a2b6c2d1.webp"
-    },
-    {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/2eba1c38af9bef30892f20e286e096c9473ea357aee3398dd62c25a216582952/2eba1c38af9bef30892f20e286e096c9473ea357aee3398dd62c25a216582952.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/2eba1c38af9bef30892f20e286e096c9473ea357aee3398dd62c25a216582952/thumb/2eba1c38af9bef30892f20e286e096c9473ea357aee3398dd62c25a216582952.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/f25019cdc22bf880f65941b4704112805291aa69afd29536df92a9c611b5e0c2/f25019cdc22bf880f65941b4704112805291aa69afd29536df92a9c611b5e0c2.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/f25019cdc22bf880f65941b4704112805291aa69afd29536df92a9c611b5e0c2/thumb/f25019cdc22bf880f65941b4704112805291aa69afd29536df92a9c611b5e0c2.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/0607c811b5f235bf5fb0393d8bf71115f83451ee6d125b50862405b3326eddbf/0607c811b5f235bf5fb0393d8bf71115f83451ee6d125b50862405b3326eddbf.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/0607c811b5f235bf5fb0393d8bf71115f83451ee6d125b50862405b3326eddbf/thumb/0607c811b5f235bf5fb0393d8bf71115f83451ee6d125b50862405b3326eddbf.webp"
-    },
-    {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/b226ed35a60b940cf5d8506ad27db1f150b7ca535feaa8745ad1e77b6cde2dd6/b226ed35a60b940cf5d8506ad27db1f150b7ca535feaa8745ad1e77b6cde2dd6.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/b226ed35a60b940cf5d8506ad27db1f150b7ca535feaa8745ad1e77b6cde2dd6/thumb/b226ed35a60b940cf5d8506ad27db1f150b7ca535feaa8745ad1e77b6cde2dd6.webp"
-    }
-   ]
-  },
-  {
-   "n": 12,
-   "titulo": "Revelaciones proféticas del fin de los tiempos",
-   "inicio": "2026-12-12",
-   "fin": "2026-12-18",
-   "clase": "2026-12-19",
-   "memorizar": "«Después de esto derramaré mi Espíritu sobre toda carne; sus hijos e hijas profetizarán, sus ancianos tendrán sueños y sus jóvenes verán visiones; hasta sobre los siervos y las siervas derramaré mi Espíritu en esos días» (Joel 2:28-29).",
-   "lecturas": "Joel 2:28-32; Hechos 2:1-21; Efesios 4:11-14; Apocalipsis 12:17; 19:10; Hechos 2:36-42",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=12",
-   "dias": [
-    {
-     "fecha": "2026-12-12",
-     "titulo": "Revelaciones Proféticas del Fin de los Tiempos",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/044de121ac594dc5caf59d266a140114effa251821d01d941834057b2b34b784/044de121ac594dc5caf59d266a140114effa251821d01d941834057b2b34b784.mp3"
-    },
-    {
-     "fecha": "2026-12-13",
-     "titulo": "La Promesa de Joel",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/3a4b1470fdbaf10082d7a027ce49dfe401339ae449449471920d77d90cf2f3c7/3a4b1470fdbaf10082d7a027ce49dfe401339ae449449471920d77d90cf2f3c7.mp3"
-    },
-    {
-     "fecha": "2026-12-14",
-     "titulo": "Pentecostés",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/e69dfa588b306f0c307d30baacbb6e07f0e7367033953d404a2c8eef2b1d1d5f/e69dfa588b306f0c307d30baacbb6e07f0e7367033953d404a2c8eef2b1d1d5f.mp3"
-    },
-    {
-     "fecha": "2026-12-15",
-     "titulo": "Dones del Espíritu",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/7ca68dc9b44c0f8d10645e00e33167cc45bdb267d2f97131ef015c531fe536a3/7ca68dc9b44c0f8d10645e00e33167cc45bdb267d2f97131ef015c531fe536a3.mp3"
-    },
-    {
-     "fecha": "2026-12-16",
-     "titulo": "El Remanente del Tiempo del Fin",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/b06ac3fe2d761e02d358c7eb5fb944be1fe65ad19c1dd9eadc7a1ab7906f0783/b06ac3fe2d761e02d358c7eb5fb944be1fe65ad19c1dd9eadc7a1ab7906f0783.mp3"
-    },
-    {
-     "fecha": "2026-12-17",
-     "titulo": "Manifestaciones Modernas",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/ea4fc230cb80e54f802884f9029336829dfe9a0b148101fe7713f3ccba7606a4/ea4fc230cb80e54f802884f9029336829dfe9a0b148101fe7713f3ccba7606a4.mp3"
-    },
-    {
-     "fecha": "2026-12-18",
-     "titulo": "Todo Acerca de la Misión",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/4966a45036106a3bb060ae6a63b1808bac191530cfcdf1eb6205b7eb7814754d/4966a45036106a3bb060ae6a63b1808bac191530cfcdf1eb6205b7eb7814754d.mp3"
-    }
-   ],
-   "videos": [
-    {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/e7a6d55c50d78fab3269ee1911e8eea917aa169ca490ec89940b3848d82bde18/e7a6d55c50d78fab3269ee1911e8eea917aa169ca490ec89940b3848d82bde18.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/e7a6d55c50d78fab3269ee1911e8eea917aa169ca490ec89940b3848d82bde18/thumb/e7a6d55c50d78fab3269ee1911e8eea917aa169ca490ec89940b3848d82bde18.webp"
-    },
-    {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/4381865852c18504ba6804fa6e4f7d3d438ef8d909b1e1f49ade4fe6fb17cf32/4381865852c18504ba6804fa6e4f7d3d438ef8d909b1e1f49ade4fe6fb17cf32.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/4381865852c18504ba6804fa6e4f7d3d438ef8d909b1e1f49ade4fe6fb17cf32/thumb/4381865852c18504ba6804fa6e4f7d3d438ef8d909b1e1f49ade4fe6fb17cf32.webp"
-    },
-    {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/d3f603e54227fc43b5aa3deb11966df6be23a01af91281d0d04c648beef088fa/d3f603e54227fc43b5aa3deb11966df6be23a01af91281d0d04c648beef088fa.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/d3f603e54227fc43b5aa3deb11966df6be23a01af91281d0d04c648beef088fa/thumb/d3f603e54227fc43b5aa3deb11966df6be23a01af91281d0d04c648beef088fa.webp"
-    },
-    {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/f6b73a0c1fb2f9e0e74598326a2814f2dd3ac2159b177402db2397b5367b4569/f6b73a0c1fb2f9e0e74598326a2814f2dd3ac2159b177402db2397b5367b4569.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/f6b73a0c1fb2f9e0e74598326a2814f2dd3ac2159b177402db2397b5367b4569/thumb/f6b73a0c1fb2f9e0e74598326a2814f2dd3ac2159b177402db2397b5367b4569.webp"
-    }
-   ]
-  },
-  {
-   "n": 13,
-   "titulo": "Bendiciones de la palabra profética",
-   "inicio": "2026-12-19",
-   "fin": "2026-12-25",
-   "clase": "2026-12-26",
-   "memorizar": "«Toda la Escritura es inspirada por Dios, y es útil para enseñar, reprender, enmendar e instruir en justicia, para que el hombre de Dios sea perfecto, cabalmente instruido para toda buena obra» (2 Tim. 3:16-17).",
-   "lecturas": "1 Corintios 2:2; Juan 1:1-5; 2 Timoteo 3:16-17; 4:1-5; Isaías 40:1-5; Juan 17:20-23; 1 Corintios 1:10-13",
-   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2026&quarter=4&lesson=13",
-   "dias": [
-    {
-     "fecha": "2026-12-19",
-     "titulo": "Bendiciones de la Palabra Profética",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/32287974198ac99bc6b2d873885901fe855202a4fdc42001e24ae71b073c88fa/32287974198ac99bc6b2d873885901fe855202a4fdc42001e24ae71b073c88fa.mp3"
-    },
-    {
-     "fecha": "2026-12-20",
-     "titulo": "La Profecía Exalta a Cristo",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/ffcc5988d531dcb808a75fbb5319745a1f9be89dc7a42d850e2feee8f3b5568a/ffcc5988d531dcb808a75fbb5319745a1f9be89dc7a42d850e2feee8f3b5568a.mp3"
-    },
-    {
-     "fecha": "2026-12-21",
-     "titulo": "La Profecía Confirma la Biblia",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/13db29142f5c30113d93ba4856c4a16fb15e01ca2c8622f607c5f326876ee558/13db29142f5c30113d93ba4856c4a16fb15e01ca2c8622f607c5f326876ee558.mp3"
-    },
-    {
-     "fecha": "2026-12-22",
-     "titulo": "La Profecía Como Detector Divino de la Verdad",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/0294a2151e365327c5dd6c07c0f0f884002fd2c767dcfa8b43388a245b9a3d7f/0294a2151e365327c5dd6c07c0f0f884002fd2c767dcfa8b43388a245b9a3d7f.mp3"
-    },
-    {
-     "fecha": "2026-12-23",
-     "titulo": "La Profecía Consuela al Pueblo de Dios",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/7470e46666e36c5b4ab3424761bd19e9df514dcfd4a3083321ed7601731fd9ee/7470e46666e36c5b4ab3424761bd19e9df514dcfd4a3083321ed7601731fd9ee.mp3"
-    },
-    {
-     "fecha": "2026-12-24",
-     "titulo": "La Profecía Une al Cuerpo de la Iglesia en Cristo",
-     "audio": "https://sabbath-school-media.adventech.io/audio/es/2026-04/24cfdfc6841bcca15e0b45b8351b579e561dec0db55c2680cd2f649c9cb39164/24cfdfc6841bcca15e0b45b8351b579e561dec0db55c2680cd2f649c9cb39164.mp3"
-    },
-    {
-     "fecha": "2026-12-25",
-     "titulo": "Inténtalo Nuevamente",
+     "fecha": "2027-01-08",
+     "titulo": "Para Estudiar y Meditar",
      "audio": null
     }
    ],
-   "videos": [
+   "videos": []
+  },
+  {
+   "n": 3,
+   "titulo": "El Hijo del hombre y el juicio final",
+   "inicio": "2027-01-09",
+   "fin": "2027-01-15",
+   "clase": "2027-01-16",
+   "memorizar": "«De su presencia manaba un río de fuego, y a su servicio estaba una multitud imposible de ser contada. El Juez se sentó, y los libros fueron abiertos» (Dan. 7:10, RVC).",
+   "lecturas": "Génesis 3:8-19; Daniel 7:10; Romanos 14:10; 2 Corintios 5:10; Hebreos 9:27; Apocalipsis 20:12-15",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=3",
+   "dias": [
     {
-     "autor": "Escuela Sabática Viva",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/3d6c1b8deb1cd22f4025e064771b55d95ca1daa99ad7a2451053fdfcf39867d3/3d6c1b8deb1cd22f4025e064771b55d95ca1daa99ad7a2451053fdfcf39867d3.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/3d6c1b8deb1cd22f4025e064771b55d95ca1daa99ad7a2451053fdfcf39867d3/thumb/3d6c1b8deb1cd22f4025e064771b55d95ca1daa99ad7a2451053fdfcf39867d3.webp"
+     "fecha": "2027-01-09",
+     "titulo": "El Hijo del Hombre y el Juicio Final",
+     "audio": null
     },
     {
-     "autor": "Escrito Está",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/14d200818988decb7cb1d3b57b699a5eb3e877bcfed65538d455b1f367555f54/14d200818988decb7cb1d3b57b699a5eb3e877bcfed65538d455b1f367555f54.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/14d200818988decb7cb1d3b57b699a5eb3e877bcfed65538d455b1f367555f54/thumb/14d200818988decb7cb1d3b57b699a5eb3e877bcfed65538d455b1f367555f54.webp"
+     "fecha": "2027-01-10",
+     "titulo": "El Dios que Juzga",
+     "audio": null
     },
     {
-     "autor": "Pastor Alejandro Bullon",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/b62aadf6d14586028d0ec77ada022674b43ee070c3734d54fe497a21b604eb6c/b62aadf6d14586028d0ec77ada022674b43ee070c3734d54fe497a21b604eb6c.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/b62aadf6d14586028d0ec77ada022674b43ee070c3734d54fe497a21b604eb6c/thumb/b62aadf6d14586028d0ec77ada022674b43ee070c3734d54fe497a21b604eb6c.webp"
+     "fecha": "2027-01-11",
+     "titulo": "El Proceso Judicial",
+     "audio": null
     },
     {
-     "autor": "Pastor Daniel Herrera",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/ae88649e65173ac558f83d76f0e6e95b4c0ea45ef65156ccf91103f46b58d907/ae88649e65173ac558f83d76f0e6e95b4c0ea45ef65156ccf91103f46b58d907.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/ae88649e65173ac558f83d76f0e6e95b4c0ea45ef65156ccf91103f46b58d907/thumb/ae88649e65173ac558f83d76f0e6e95b4c0ea45ef65156ccf91103f46b58d907.webp"
+     "fecha": "2027-01-12",
+     "titulo": "El Juicio Ha Llegado",
+     "audio": null
     },
     {
-     "autor": "Nuevo Tiempo Chile",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/8577147d8fb2df79330c2578b4eeaac8c3d8432e5244adddf40977ce36aacefb/8577147d8fb2df79330c2578b4eeaac8c3d8432e5244adddf40977ce36aacefb.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/8577147d8fb2df79330c2578b4eeaac8c3d8432e5244adddf40977ce36aacefb/thumb/8577147d8fb2df79330c2578b4eeaac8c3d8432e5244adddf40977ce36aacefb.webp"
+     "fecha": "2027-01-13",
+     "titulo": "El Juicio de los Impíos",
+     "audio": null
     },
     {
-     "autor": "SUMtv Latino",
-     "src": "https://sabbath-school-media.adventech.io/video/es/2026-04/406e82e337d127ae38d53555ffce5227b41af502baefd7256a11082fb36b67c4/406e82e337d127ae38d53555ffce5227b41af502baefd7256a11082fb36b67c4.mp4",
-     "miniatura": "https://sabbath-school-media.adventech.io/video/es/2026-04/406e82e337d127ae38d53555ffce5227b41af502baefd7256a11082fb36b67c4/thumb/406e82e337d127ae38d53555ffce5227b41af502baefd7256a11082fb36b67c4.webp"
+     "fecha": "2027-01-14",
+     "titulo": "El Propósito del Juicio",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-15",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
     }
-   ]
+   ],
+   "videos": []
+  },
+  {
+   "n": 4,
+   "titulo": "El Príncipe del ejército celestial (Dan. 8)",
+   "inicio": "2027-01-16",
+   "fin": "2027-01-22",
+   "clase": "2027-01-23",
+   "memorizar": "«Entonces se acercó a mí, y con su venida me asusté y caí sobre mi rostro. Pero él me dijo: “Hijo [descendiente] de Adán, entiende que la visión es para el tiempo del fin”» (Dan. 8:17).",
+   "lecturas": "Daniel 8",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=4",
+   "dias": [
+    {
+     "fecha": "2027-01-16",
+     "titulo": "El Príncipe del Ejército Celestial (Dan. 8)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-17",
+     "titulo": "Un Repaso de la Historia Mundial (Dan. 8:1-14)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-18",
+     "titulo": "El Cuerno Pequeño: Parte 1 (Dan. 8:9-10, 23-25)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-19",
+     "titulo": "El Cuerno Pequeño: Parte 2 (Dan. 8:10-12)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-20",
+     "titulo": "El Falso Ministerio Sacerdotal (Dan. 8:11-13)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-21",
+     "titulo": "«Hasta 2300 Tardes y Mañanas» (Dan. 8:14)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-22",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
+    }
+   ],
+   "videos": []
+  },
+  {
+   "n": 5,
+   "titulo": "La venida del Mesías (Dan. 9)",
+   "inicio": "2027-01-23",
+   "fin": "2027-01-29",
+   "clase": "2027-01-30",
+   "memorizar": "«Pero él fue herido por nuestras rebeliones, molido por nuestros pecados. El castigo que nos trae paz lo cargó él, y por su llaga fuimos sanados» (Isa. 53:5).",
+   "lecturas": "Daniel 9; Hebreos 10:8-10; Esdras 7",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=5",
+   "dias": [
+    {
+     "fecha": "2027-01-23",
+     "titulo": "La Venida del Mesías (Dan. 9)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-24",
+     "titulo": "La Oración de Daniel (Dan. 9:1-19)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-25",
+     "titulo": "Daniel 8 y 9: los Vínculos Entre Ambos (Dan. 8:26-27; 9:23-27)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-26",
+     "titulo": "Las Setenta Semanas",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-27",
+     "titulo": "La Llegada del Mesías (Dan. 9:25-27)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-28",
+     "titulo": "Cronología de las 70 Semanas (Esd. 7; Dan. 9:25)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-29",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
+    }
+   ],
+   "videos": []
+  },
+  {
+   "n": 6,
+   "titulo": "El Día escatológico de la Expiación",
+   "inicio": "2027-01-30",
+   "fin": "2027-02-05",
+   "clase": "2027-02-06",
+   "memorizar": "«Fue, pues, necesario que la copia de las realidades celestiales fuese purificada con esos sacrificios; pero las realidades celestiales mismas requieren mejores sacrificios que estos» (Heb. 9:23).",
+   "lecturas": "Éxodo 25:8; Daniel 7:9-10; 9:24; Romanos 8:34; Hebreos 7:25; Daniel 8:14; Levítico 16",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=6",
+   "dias": [
+    {
+     "fecha": "2027-01-30",
+     "titulo": "El Día Escatológico de la Expiación",
+     "audio": null
+    },
+    {
+     "fecha": "2027-01-31",
+     "titulo": "El Santuario Terrenal y el Celestial",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-01",
+     "titulo": "Los Servicios Diarios (Dan. 8:11-12; Rom. 8:34; Heb. 5:1; 7:25)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-02",
+     "titulo": "El Día de Expiación: Parte 1",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-03",
+     "titulo": "El Día de Expiación: Parte 2",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-04",
+     "titulo": "Significado del Día Escatológico de la Expiación",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-05",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
+    }
+   ],
+   "videos": []
+  },
+  {
+   "n": 7,
+   "titulo": "El sermón apocalíptico de Jesús (Mat. 24)",
+   "inicio": "2027-02-06",
+   "fin": "2027-02-12",
+   "clase": "2027-02-13",
+   "memorizar": "«Y entonces aparecerá en el cielo la señal del Hijo del hombre, y todas las naciones de la tierra se lamentarán; y verán al Hijo del hombre que viene sobre las nubes del cielo, con gran poder y gran majestad» (Mat. 24:30).",
+   "lecturas": "Mateo 24",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=7",
+   "dias": [
+    {
+     "fecha": "2027-02-06",
+     "titulo": "El Sermón Apocalíptico de Jesús (Mat. 24)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-07",
+     "titulo": "Jesús y el Futuro de su Pueblo (Mat. 24:1-3)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-08",
+     "titulo": "Las Señales del Fin del Tiempo (Mat. 24:4-14)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-09",
+     "titulo": "La Caída de Jerusalén (Mat. 24:1-20)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-10",
+     "titulo": "Una Señal del Regreso de Jesús (Mat. 24:21-31)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-11",
+     "titulo": "Otra Señal de la Segunda Venida (Mat. 24:29-31)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-12",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
+    }
+   ],
+   "videos": []
+  },
+  {
+   "n": 8,
+   "titulo": "El Hijo, la iglesia y el dragón (Apoc. 12)",
+   "inicio": "2027-02-13",
+   "fin": "2027-02-19",
+   "clase": "2027-02-20",
+   "memorizar": "«Ellos lo han vencido por la sangre del Cordero y por la palabra del testimonio de ellos, y no amaron su propia vida ni aun ante la muerte. Por eso, ¡alégrense, cielos, y ustedes, los que habitan en ellos!» (Apoc. 12:11-12).",
+   "lecturas": "Apocalipsis 12",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=8",
+   "dias": [
+    {
+     "fecha": "2027-02-13",
+     "titulo": "El Hijo, la Iglesia y el Dragón (Apoc. 12)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-14",
+     "titulo": "La Mujer y el Hijo Varón (Apoc. 12:1-2)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-15",
+     "titulo": "El Hijo y el Dragón (Apoc. 12:3-5)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-16",
+     "titulo": "Guerra en el Cielo (Apoc. 12:7-12)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-17",
+     "titulo": "La Mujer y el Dragón (Apoc. 12:6, 13-16)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-18",
+     "titulo": "El Dragón y el Remanente (Apoc. 12:17)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-19",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
+    }
+   ],
+   "videos": []
+  },
+  {
+   "n": 9,
+   "titulo": "La bestia del mar",
+   "inicio": "2027-02-20",
+   "fin": "2027-02-26",
+   "clase": "2027-02-27",
+   "memorizar": "«El que sea sentenciado a la cárcel, a la cárcel irá. El que sea sentenciado a espada, a espada morirá. Aquí está la perseverancia y la fe de los santos» (Apoc. 13:10).",
+   "lecturas": "Apocalipsis 13:1-10",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=9",
+   "dias": [
+    {
+     "fecha": "2027-02-20",
+     "titulo": "La Bestia del Mar",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-21",
+     "titulo": "Descripción de la Bestia del Mar",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-22",
+     "titulo": "Realidades Bestiales (Apoc. 13:2, 4)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-23",
+     "titulo": "La Blasfemia de la Bestia (Apoc. 13:5-7)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-24",
+     "titulo": "El Libro de la Bestia",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-25",
+     "titulo": "Una Exhortación",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-26",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
+    }
+   ],
+   "videos": []
+  },
+  {
+   "n": 10,
+   "titulo": "La bestia de la tierra",
+   "inicio": "2027-02-27",
+   "fin": "2027-03-05",
+   "clase": "2027-03-06",
+   "memorizar": "«Entonces miré y vi al Cordero de pie sobre el monte Sion, y con él ciento cuarenta y cuatro mil que tenían el nombre del Cordero y el nombre de su Padre escrito en sus frentes» (Apoc. 14:1).",
+   "lecturas": "Apocalipsis 13:11-18",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=10",
+   "dias": [
+    {
+     "fecha": "2027-02-27",
+     "titulo": "La Bestia de la Tierra",
+     "audio": null
+    },
+    {
+     "fecha": "2027-02-28",
+     "titulo": "Descripción de la Bestia de la Tierra",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-01",
+     "titulo": "La Unión de las Dos Bestias (Apoc. 13:12)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-02",
+     "titulo": "El Espiritismo y las Bestias: Milagros (Apoc. 13:13-14)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-03",
+     "titulo": "La Imagen de la Bestia (Apoc. 13:14-15)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-04",
+     "titulo": "La Marca y el Número de la Bestia (Apoc. 13:16-18; 14:1)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-05",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
+    }
+   ],
+   "videos": []
+  },
+  {
+   "n": 11,
+   "titulo": "El mensaje de los tres ángeles (Apoc. 14:1-12)",
+   "inicio": "2027-03-06",
+   "fin": "2027-03-12",
+   "clase": "2027-03-13",
+   "memorizar": "«Decía a gran voz: “¡Teman a Dios y denle gloria, porque ha llegado la hora de su juicio! Y adoren al que hizo el cielo y la tierra, el mar y las fuentes de las aguas”» (Apoc. 14:7).",
+   "lecturas": "Apocalipsis 14:1-12",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=11",
+   "dias": [
+    {
+     "fecha": "2027-03-06",
+     "titulo": "El Mensaje de los Tres Ángeles (Apoc. 14:1-12)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-07",
+     "titulo": "Sion y Armagedón (Apoc. 14:1-5; 16:12-16)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-08",
+     "titulo": "El Sello de Dios y el Remanente (Apoc. 7:2-4; 14:1-5)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-09",
+     "titulo": "El Mensaje del Primer Ángel (Apoc. 14:6-7)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-10",
+     "titulo": "El Mensaje del Segundo Ángel (Apoc. 14:8)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-11",
+     "titulo": "El Mensaje del Tercer Ángel (Apoc. 14:9-12)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-12",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
+    }
+   ],
+   "videos": []
+  },
+  {
+   "n": 12,
+   "titulo": "La bendita esperanza de la Segunda Venida",
+   "inicio": "2027-03-13",
+   "fin": "2027-03-19",
+   "clase": "2027-03-20",
+   "memorizar": "«El que testifica de estas cosas dice: “Ciertamente, vengo en breve”. ¡Amén! ¡Ven, Señor Jesús! La gracia de nuestro Señor Jesucristo sea con todos ustedes. ¡Amén!» (Apoc. 22:20-21).",
+   "lecturas": "Hechos 1:10-11; Mateo 24:30; 1 Tesalonicenses 4:15-17; Juan 14:1-3; Apocalipsis 21:1-7; Isaías 35",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=12",
+   "dias": [
+    {
+     "fecha": "2027-03-13",
+     "titulo": "La Bendita Esperanza de la Segunda Venida",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-14",
+     "titulo": "Aquel que Viene",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-15",
+     "titulo": "Una Presencia Gloriosa y Global",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-16",
+     "titulo": "Una Presencia Poderosa para su Pueblo",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-17",
+     "titulo": "Una Presencia Poderosa Contra sus Enemigos",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-18",
+     "titulo": "De Regreso al Edén",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-19",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
+    }
+   ],
+   "videos": []
+  },
+  {
+   "n": 13,
+   "titulo": "Preparación para su regreso",
+   "inicio": "2027-03-20",
+   "fin": "2027-03-26",
+   "clase": "2027-03-27",
+   "memorizar": "«Y vino y anunció la paz a ustedes, que estaban lejos, y a los que estaban cerca. […] Así, ustedes ya no son extraños ni forasteros, sino conciudadanos con los santos, miembros de la familia de Dios» (Efe. 2:17, 19).",
+   "lecturas": "Hechos 2:38; 2 Corintios 5:18-21; Isaías 53:5-6; 1 Juan 1:9; 2:1-2; Génesis 5:18-24",
+   "leer": "https://www.sabbath.school/Lesson?lang=2&year=2027&quarter=1&lesson=13",
+   "dias": [
+    {
+     "fecha": "2027-03-20",
+     "titulo": "Preparación para su Regreso",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-21",
+     "titulo": "Una Invitación",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-22",
+     "titulo": "Respondiendo a la Invitación",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-23",
+     "titulo": "En Armonía con Dios",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-24",
+     "titulo": "El Crecimiento en Cristo",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-25",
+     "titulo": "Recorriendo el Camino (Gén. 5:18-24)",
+     "audio": null
+    },
+    {
+     "fecha": "2027-03-26",
+     "titulo": "Para Estudiar y Meditar",
+     "audio": null
+    }
+   ],
+   "videos": []
   }
  ]
 }
